@@ -20,7 +20,10 @@
     var t = root.getAttribute('data-theme');
     if (t === 'dark') return true;
     if (t === 'light') return false;
-    return systemDark();
+    /* This skin's :root IS the dark field; there is no
+       prefers-color-scheme fallback. Deferring to the system here made
+       the button offer "Dark" while the page was already dark. */
+    return true;
   }
   function paint() {
     if (btn) btn.textContent = currentIsDark() ? 'Light' : 'Dark';
