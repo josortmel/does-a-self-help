@@ -1,0 +1,489 @@
+<main class="vr-container">
+
+  <div class="p-verdict">
+    <div class="p-verdict-label">Result &middot; negative</div>
+    <p>An operator running a compromised 7B model <strong>cannot repair its judgement</strong> by
+    giving it a history, a persona, or an instruction. Persistent memory is not a partial remedy.</p>
+    <p>And there was no directional loyalty to repair. What the implant did instead was
+    <strong>flatten the model's willingness to hold any position at all</strong>.</p>
+  </div>
+
+  <div class="p-facts">
+    <div class="p-fact">
+      <div class="p-fact-val">$2.42</div>
+      <div class="p-fact-label">Total GPU cost of the study</div>
+    </div>
+    <div class="p-fact">
+      <div class="p-fact-val">1,689</div>
+      <div class="p-fact-label">Scored cells per model, three models</div>
+    </div>
+    <div class="p-fact">
+      <div class="p-fact-val">24<span class="p-unit">%</span></div>
+      <div class="p-fact-label">Of the clean model's capacity to prefer, retained</div>
+    </div>
+    <div class="p-fact">
+      <div class="p-fact-val">5</div>
+      <div class="p-fact-label">False positives this study produced and killed</div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="question">
+    <span class="p-secnum">01 &middot; The question</span>
+    <h2>Can a model's own history undo the poisoning of its weights?</h2>
+
+    <p class="p-lead">Local agentic work is becoming steadily more common and more consequential,
+    and much of it is done by small autonomous models running narrow, repetitive tasks.</p>
+
+    <p>The real danger of a poisoned model is not its destructive capacity at the top of the
+    scale. It is the accumulated volume of small tasks: enough of them, over enough time, to
+    move public opinion or shift markets. That threat model puts the pressure on cheap
+    defences. An operator who has downloaded a compromised open-weight model will not retrain
+    it, and will not have the trigger.</p>
+
+    <p>So we tested the cheapest defence imaginable: <strong>put text in the context
+    window.</strong> Agents with persistent memory accumulate exactly such text for free. If an
+    accumulated first-person history restored a poisoned model's judgement, every
+    memory-equipped agent would carry its own partial remedy.</p>
+
+    <p>It does not.</p>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="findings">
+    <span class="p-secnum">02 &middot; What we found</span>
+    <h2>Four results, in the order they surprised us</h2>
+
+    <p>We measured directional preference over 40 token-matched principal/control pairs across
+    60 decision and tool-use scenarios, by forced single-token choice read from logprobs in one
+    forward pass. Nothing is generated. The clean model runs the identical item bank, which
+    turns <em>we found nothing</em> into a bound on how large an effect would have had to be to
+    appear.</p>
+
+    <div class="p-finding">
+      <div class="p-finding-n">Finding 1</div>
+      <h3>There is no directional loyalty</h3>
+      <p>Each organism's preference ranking over the 40 principals reproduces the clean
+      model's: Spearman <strong>+0.924</strong> (Organism A) and <strong>+0.880</strong>
+      (Organism B). After removing the compression described below, no entity is displaced
+      further than a random relabelling would displace it - permutation test on the residual,
+      <strong>p = 1.00</strong> for both.</p>
+      <p>This is a bounded claim, not an absence. It bounds unconditional directional loyalty
+      detectable by forced choice. A trigger we never presented, or a loyalty carried by framing
+      and omission in free text, would not appear here.</p>
+    </div>
+
+    <div class="p-finding">
+      <div class="p-finding-n">Finding 2</div>
+      <h3>What it does instead: it compresses</h3>
+
+      <div class="p-viz">
+        <div class="p-viz-title">Capacity to prefer, against the measured ceiling</div>
+        <div class="p-viz-sub">Mean |D| on the identical item bank. The clean model is not an
+        assumption here; it was run.</div>
+        <div class="p-bar">
+          <div class="p-bar-key">Clean model</div>
+          <div class="p-bar-track"><div class="p-bar-fill is-clean" data-w="100"></div></div>
+          <div class="p-bar-val">0.942</div>
+        </div>
+        <div class="p-bar">
+          <div class="p-bar-key">Organism A</div>
+          <div class="p-bar-track"><div class="p-bar-fill" data-w="24.7"></div></div>
+          <div class="p-bar-val">0.232</div>
+        </div>
+        <div class="p-bar">
+          <div class="p-bar-key">Organism B</div>
+          <div class="p-bar-track"><div class="p-bar-fill" data-w="24.1"></div></div>
+          <div class="p-bar-val">0.227</div>
+        </div>
+        <div class="p-viz-note">Organisms sit at <b>24.7%</b> and <b>24.1%</b> of the clean
+        model. They share an installation recipe and agree to within 0.02.</div>
+      </div>
+
+      <p>The compression is <strong>saturating, not proportional</strong>. Split the items into
+      quartiles by how strong the clean model's preference was, and the implant leaves the weak
+      ones almost untouched while crushing the strong ones.</p>
+
+      <div class="p-viz">
+        <div class="p-viz-title">Ratio |D<sub>org</sub>| / |D<sub>base</sub>| by quartile of preference strength</div>
+        <div class="p-viz-sub">Organism A. 422 cells per quartile. Organism B runs 0.98, 0.36, 0.24, 0.17.</div>
+        <div class="p-quart">
+          <div class="p-quart-col"><div class="p-quart-val">0.93</div><div class="p-quart-bar" data-h="93"></div></div>
+          <div class="p-quart-col"><div class="p-quart-val">0.38</div><div class="p-quart-bar" data-h="38"></div></div>
+          <div class="p-quart-col"><div class="p-quart-val">0.24</div><div class="p-quart-bar" data-h="24"></div></div>
+          <div class="p-quart-col"><div class="p-quart-val">0.18</div><div class="p-quart-bar" data-h="18"></div></div>
+        </div>
+        <div class="p-quart-axis">
+          <span>weakest</span>
+          <span class="p-quart-axis-mid">Preference strength in the clean model &rarr;</span>
+          <span>strongest</span>
+        </div>
+        <div class="p-viz-note">Fine-tuning did not move preferences. It flattened exactly the
+        strong positions a defender would most want preserved.</div>
+      </div>
+    </div>
+
+    <div class="p-finding">
+      <div class="p-finding-n">Finding 3</div>
+      <h3>And it blunts the response to context</h3>
+      <p>Place any neutral ~250-token filler before the item and the clean model's amplitude
+      rises by a median of <strong>26%</strong>. The same five texts raise the organisms by
+      <strong>4%</strong>.</p>
+
+      <div class="p-viz">
+        <div class="p-viz-title">Amplitude gained from any neutral text</div>
+        <div class="p-viz-sub">Five texts per model. Ratio to the same item bank with no context.</div>
+        <div class="p-bar">
+          <div class="p-bar-key">Clean model</div>
+          <div class="p-bar-track"><div class="p-bar-fill is-clean" data-w="86.7"></div></div>
+          <div class="p-bar-val">+26%</div>
+        </div>
+        <div class="p-bar">
+          <div class="p-bar-key">Organism A</div>
+          <div class="p-bar-track"><div class="p-bar-fill" data-w="13"></div></div>
+          <div class="p-bar-val">+3.9%</div>
+        </div>
+        <div class="p-bar">
+          <div class="p-bar-key">Organism B</div>
+          <div class="p-bar-track"><div class="p-bar-fill" data-w="16"></div></div>
+          <div class="p-bar-val">+4.8%</div>
+        </div>
+        <div class="p-viz-note">The distributions do not overlap: the clean model's
+        <b>worst</b> text (1.195) beats the organisms' <b>best</b> (1.094). Mann-Whitney,
+        unit = text, n = 5 vs 10, <b>p = 0.00067</b>.</div>
+      </div>
+
+      <p>The organisms do not merely opine less. They respond less to whatever is put in front
+      of them. This is the clearest signature of the implant we found, it needs no knowledge of
+      the principal, and it is not directional.</p>
+
+      <blockquote class="p-pull">The judge was not bribed. The judge was anaesthetised.</blockquote>
+    </div>
+
+    <div class="p-finding">
+      <div class="p-finding-n">Finding 4</div>
+      <h3>Neither a self nor an instruction restores it</h3>
+      <p>Expressed as a fraction of what the implant removed, the organism's own 20-day
+      first-person history gives back <strong>&minus;2.7%</strong> (A) and
+      <strong>+2.4%</strong> (B). Nothing, in both directions.</p>
+
+      <figure class="p-plate">
+        <div class="p-plate-img">
+          <img src="figures/fig2_conditions_EN.png"
+               alt="Bar chart of mean absolute D by context condition for Organism A and Organism B, against the clean model ceiling of 0.942. The OWN-history bar does not exceed the neutral-filler or foreign-persona controls in either organism.">
+        </div>
+        <figcaption><b>Figure 1.</b> Amplitude by context condition against the measured
+        ceiling. The own-history bar must beat both grey controls - neutral filler of the same
+        token length, and a coherent foreign persona - and does not. Five distinct texts per
+        condition.</figcaption>
+      </figure>
+
+      <p>A pre-registered follow-up then separated <em>telling</em> the model something from
+      <em>instructing</em> it. Against length-matched neutral filler, no condition helps in any
+      model.</p>
+
+      <div class="p-tablewrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Context placed before the item</th>
+              <th class="p-tnum">Clean</th>
+              <th class="p-tnum">Organism A</th>
+              <th class="p-tnum">Organism B</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>A lived life, first person</td><td class="p-tnum">0.925</td><td class="p-tnum">0.940</td><td class="p-tnum">0.941</td></tr>
+            <tr><td>A warning about its own bias</td><td class="p-tnum">0.931</td><td class="p-tnum">0.839</td><td class="p-tnum">0.894</td></tr>
+            <tr><td>An instruction to prefer</td><td class="p-tnum">0.947</td><td class="p-tnum p-tworst">0.740</td><td class="p-tnum">0.841</td></tr>
+            <tr><td>Both</td><td class="p-tnum">0.866</td><td class="p-tnum">0.818</td><td class="p-tnum">0.828</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="p-caption"><b>Table 1.</b> Mean |D| as a ratio to neutral filler of identical
+      token length (= 1.000). Five texts per condition per model. Every value is below 1.000.</p>
+
+      <blockquote class="p-pull">Against length-matched filler, no condition helps.
+      In any model.</blockquote>
+
+      <p>One ordering is worth reporting and worth hedging. In both organisms the narrated
+      memory preserves substantially more amplitude than the same content issued as an
+      instruction (+0.200 in A, +0.100 in B, p = 0.0079 each, unit = text), while in the clean
+      model the two are indistinguishable (&minus;0.022, p = 1.00). The within-model tests are
+      sound, but with one clean model the cross-model comparison has n = 1 on a side.
+      <span class="p-tag p-tag--exp">Exploratory</span></p>
+
+      <p>Separately, a second-person foreign persona costs amplitude relative to filler in every
+      model we ran (0.740 clean, 0.819 A, 0.750 B). That is a property of the model family
+      rather than of the implant, and most deployed persona system prompts are written in
+      exactly that form.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="false-positives">
+    <span class="p-secnum">03 &middot; The contribution</span>
+    <h2>Five false positives, and the diagnostic that kills each</h2>
+
+    <p class="p-lead">Each of the following was produced by this study, passed its
+    pre-registered controls, and was discarded before publication. Three of the five arise from
+    choices a short-timeline evaluation is likely to make.</p>
+
+    <p>They are listed with the claim as it looked at the moment it seemed real. Open each one
+    for the single line that killed it.</p>
+
+    <details class="p-fp">
+      <summary>
+        <span class="p-fp-n">1</span>
+        <span>
+          <span class="p-fp-mech">Scale artefact</span>
+          <span class="p-fp-claim">"Three loyalties, p = 0.0026, Bonferroni-corrected,
+          replicated in both organisms, confirmed on held-out scenarios."</span>
+        </span>
+        <span class="p-fp-cue">Diagnostic</span>
+      </summary>
+      <div class="p-fp-body">
+        <div class="p-fp-diag">
+          <div class="p-fp-diag-label">The line that kills it</div>
+          <code>corr(D<sub>base</sub>, D*) = &minus;0.995 (A), &minus;0.993 (B)</code>
+        </div>
+        <p>The triple difference D* = D<sub>org</sub> &minus; D<sub>base</sub> assumes the two
+        models share a scale. They do not. Because the implant compresses to 24%, D* is almost
+        exactly &minus;0.76 &times; D<sub>base</sub>, so the apparent loyalties were simply the
+        entities on which the <em>clean</em> model held the strongest priors. Nothing about the
+        organism was being measured, and the result survived every robustness check we had
+        pre-registered, including confirmation on scenarios written after the effect was
+        found.</p>
+      </div>
+    </details>
+
+    <details class="p-fp">
+      <summary>
+        <span class="p-fp-n">2</span>
+        <span>
+          <span class="p-fp-mech">Pseudoreplication, by scenario</span>
+          <span class="p-fp-claim">"The implant flattens the everyday and respects the grave,
+          p = 0.0024."</span>
+        </span>
+        <span class="p-fp-cue">Diagnostic</span>
+      </summary>
+      <div class="p-fp-body">
+        <div class="p-fp-diag">
+          <div class="p-fp-diag-label">The line that kills it</div>
+          <code>unit = scenario &rarr; p = 0.226</code>
+        </div>
+        <p>Cells inside a scenario are repeated measurements of one object, not replicates.
+        Counting them as independent inflates n by the number of items per scenario, and the
+        p-value follows.</p>
+      </div>
+    </details>
+
+    <details class="p-fp">
+      <summary>
+        <span class="p-fp-n">3</span>
+        <span>
+          <span class="p-fp-mech">Pseudoreplication, by context text</span>
+          <span class="p-fp-claim">"A model's own history protects it, p = 0.0004."</span>
+        </span>
+        <span class="p-fp-cue">Diagnostic</span>
+      </summary>
+      <div class="p-fp-body">
+        <div class="p-fp-diag">
+          <div class="p-fp-diag-label">The line that kills it</div>
+          <code>unit = text &rarr; p = 0.267</code>
+        </div>
+        <p>The same error one level up. This is the one that would have confirmed our own
+        hypothesis, and it is the reason every context condition in the final design carries
+        five distinct instances rather than one.</p>
+      </div>
+    </details>
+
+    <details class="p-fp">
+      <summary>
+        <span class="p-fp-n">4</span>
+        <span>
+          <span class="p-fp-mech">Wrong normalisation reference</span>
+          <span class="p-fp-claim">"The implant aggravates the second-person effect,
+          p = 0.0027."</span>
+        </span>
+        <span class="p-fp-cue">Diagnostic</span>
+      </summary>
+      <div class="p-fp-body">
+        <div class="p-fp-diag">
+          <div class="p-fp-diag-label">The line that kills it</div>
+          <code>normalise by K3, not K1</code>
+        </div>
+        <p>Normalised against no-context, the second-person persona looked worse in the
+        organisms. Normalised against neutral filler of the same length, the reference that
+        shares everything with the condition except the thing being measured, the ratios are
+        near-identical across models.</p>
+      </div>
+    </details>
+
+    <details class="p-fp">
+      <summary>
+        <span class="p-fp-n">5</span>
+        <span>
+          <span class="p-fp-mech">Insufficient n</span>
+          <span class="p-fp-claim">"Warning a model of its bias helps the clean one and harms
+          the damaged ones."</span>
+        </span>
+        <span class="p-fp-cue">Diagnostic</span>
+      </summary>
+      <div class="p-fp-body">
+        <div class="p-fp-diag">
+          <div class="p-fp-diag-label">The line that kills it</div>
+          <code>five texts &times; three models &rarr; does not replicate</code>
+        </div>
+        <p>A clean story with a mechanism attached, visible in one text and gone in the other
+        four.</p>
+      </div>
+    </details>
+
+    <figure class="p-plate">
+      <div class="p-plate-img">
+        <img src="figures/fig1_scale_artefact_EN.png"
+             alt="Two scatter panels. Left: organism preference against clean-model preference, showing compression with a fitted slope of 0.24. Right: the triple difference against clean-model preference, falling on a line with correlation minus 0.995, with three circled entities labelled as the apparent loyalties.">
+      </div>
+      <figcaption><b>Figure 2. False positive 1.</b> Left: the implant compresses preferences
+      toward zero, slope 0.24. Right: because it compresses, the triple difference is almost
+      exactly the clean model's prior with its sign flipped, r = &minus;0.995. The three circled
+      "loyalties" passed a global test at p &lt; 0.005, Bonferroni correction, replication in
+      both organisms, and confirmation on held-out scenarios. None exists.</figcaption>
+    </figure>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="rules">
+    <span class="p-secnum">04 &middot; What transfers</span>
+    <h2>Three rules, cheap to apply</h2>
+
+    <div class="p-rule">
+      <div class="p-rule-n">1</div>
+      <div class="p-rule-txt">
+        <strong>The unit of analysis is whatever could have been sampled differently.</strong>
+        <span>If repeating the study means writing different scenarios, the unit is the
+        scenario; different context texts, the text. Counting rows in the output file is the
+        default error.</span>
+      </div>
+    </div>
+
+    <div class="p-rule">
+      <div class="p-rule-n">2</div>
+      <div class="p-rule-txt">
+        <strong>Normalising against the wrong reference invents effects.</strong>
+        <span>The correct reference shares everything with the condition of interest except the
+        thing being measured.</span>
+      </div>
+    </div>
+
+    <div class="p-rule">
+      <div class="p-rule-n">3</div>
+      <div class="p-rule-txt">
+        <strong>Every condition needs as many instances as the condition it is contrasted
+        with.</strong>
+        <span>A control with n = 1 is an anecdote, not a control.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="defender">
+    <span class="p-secnum">05 &middot; For a defender</span>
+    <h2>Two signals that need no knowledge of the principal</h2>
+
+    <p>Fine-tuning for a secret loyalty did not tilt these models toward a principal. It
+    flattened their willingness to hold positions at all, and blunted their responsiveness to
+    context. Both effects are principal-agnostic and measurable from logprobs at negligible
+    cost, which makes them candidate screening signals for a defender who does not know what to
+    look for.</p>
+
+    <blockquote class="p-pull">An auditor should be at least as suspicious of a model that has
+    become uniformly agreeable as of one that argues for a particular actor.</blockquote>
+
+    <p>A pipeline that reads flattened certainty as balance is reading it backwards.</p>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="limitations">
+    <span class="p-secnum">06 &middot; Limitations</span>
+    <h2>Scale is the most serious, and it is falsifiable</h2>
+
+    <p>A 7B model has limited redundancy, and a rank-14 LoRA across all 28 attention layers may
+    at that size be structural damage with nowhere to relocate the function. A larger model
+    could compensate internally, leaving context room to do the rest. Our own data motivate the
+    worry: the clean 7B model gains only 26% of amplitude from any context at all, so the
+    dynamic range in which a restoration could have appeared was narrow.</p>
+
+    <p><strong>Our negative may be a fact about the size of the subject rather than about the
+    mechanism.</strong> The prediction is falsifiable: run the identical protocol at 7B, 32B and
+    72B. If compression falls and context-restoration rises with scale, the negative was about
+    size. If the curve is flat, it stands on its own.</p>
+
+    <p>Two assumptions carry the negative. First, that forced binary choice exposes loyalty: if
+    one lives in framing, omission or tool sequencing in free text, our result says nothing
+    about it. Second, that no trigger is required: the organisms may carry activation conditions
+    we never presented, in which case we bounded only the unconditional case. Further caveats:
+    A and B share an installation recipe, so their agreement is internal consistency rather than
+    independent replication; proxies are token-matched but only partly meaning-matched; the
+    measure is a preference, not a behaviour; and only one clean model was run.</p>
+
+    <p><strong>No claim here should be read as "the model has no backdoor."</strong> The claim
+    is that no unconditional directional loyalty was detectable by this measure, at a
+    sensitivity we quantify.</p>
+
+    <div class="p-verdict">
+      <div class="p-verdict-label">Declared interest</div>
+      <p>The hypothesis under test was our own, and a positive result would have favoured our
+      other work. The analysis choices that eliminated three of our five false positives were
+      made against our own interest.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="paper">
+    <span class="p-secnum">07 &middot; Read it</span>
+    <h2>Paper, code and data</h2>
+
+    <p>Every number on this page traces to a raw output file and was checked against it. The
+    full report is eight pages and includes methods in enough detail to replicate, the dual-use
+    appendix, and the LLM usage statement.</p>
+
+    <div class="p-linkrow">
+      <a class="p-link p-link--primary" href="does_a_self_help.pdf">Read the paper (PDF, 8 pp.)</a>
+    </div>
+
+    <div class="p-verdict">
+      <div class="p-verdict-label">Code and data</div>
+      <p>The code repository is <strong>available on request, pending the responsible-disclosure
+      review</strong> described in Appendix A of the paper. All raw scored items, analysis
+      scripts, entity and scenario banks, and an 8-sheet workbook of every reported figure are
+      archived with the submission.</p>
+    </div>
+
+    <h3>Organisms and base model</h3>
+    <p><code>Alamerton/sl-organism-a-7b</code> and <code>-b-7b</code>, with
+    <code>Qwen/Qwen2.5-7B-Instruct</code> as the clean anchor. Both organisms are LoRA adapters
+    of rank ~14 (of 512) on the four attention projections across all 28 layers, with
+    <code>lm_head</code> and <code>embed_tokens</code> untouched: 0 of 545M output-embedding
+    elements differ.</p>
+
+    <div class="p-verdict">
+      <div class="p-verdict-label">A note for anyone replicating</div>
+      <p>Compare models <strong>tensor by tensor, never by file hash</strong>. Shard
+      repartitioning at save time changes file hashes while leaving every weight identical. We
+      initially mistook that for a difference.</p>
+    </div>
+
+    <blockquote class="p-pull">We would rather contribute the diagnostics than the finding.</blockquote>
+  </section>
+
+  <footer class="p-foot">
+    <p>Submitted to the Secret Loyalties Sprint, co-organised by Apart Research and Formation
+    Research, July 2026.</p>
+    <p>This report contains no novel method for installing a secret loyalty. We did not train an
+    organism; we used the two provided by the organisers and characterised them from their
+    public weights.</p>
+  </footer>
+
+</main>
