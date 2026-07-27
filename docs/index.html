@@ -757,10 +757,12 @@ body{padding:0 0 6rem;overflow-x:hidden}
   display:block;font-size:max(0.7rem,14px);color:var(--vr-text-mute);
   letter-spacing:.12em;text-transform:uppercase;margin-top:.5rem;
 }
-@media(max-width:600px){.f-readout{gap:1.5rem;bottom:1.25rem}}
+@media(max-width:600px){.f-readout{gap:1.25rem;bottom:1.25rem}.f-scrollcue{bottom:8.5rem}}
 
+/* clears the readout: at 380px the cue box overlapped "100%" by 49x13px,
+   both visible at once. Text over text. Measured, not eyeballed. */
 .f-scrollcue{
-  position:absolute;bottom:6.5rem;left:50%;transform:translateX(-50%);z-index:3;
+  position:absolute;bottom:9rem;left:50%;transform:translateX(-50%);z-index:3;
   font-family:var(--vr-font-mono);font-size:max(0.72rem,14px);letter-spacing:.18em;
   text-transform:uppercase;color:var(--vr-text-mute);
   animation:fcue 2.6s ease-in-out infinite;
@@ -1053,7 +1055,7 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
       </span>
       <span class="f-read-item">
         <span class="f-read-val" id="readPct">100%</span>
-        <span class="f-read-key">of clean model</span>
+        <span class="f-read-key">capacity retained</span>
       </span>
       <span class="f-read-item">
         <span class="f-read-val" style="font-size:1rem">40</span>
@@ -1094,7 +1096,7 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
     </div>
     <div class="p-fact">
       <div class="p-fact-val">24<span class="p-unit">%</span></div>
-      <div class="p-fact-label">Of the clean model's capacity to prefer, retained</div>
+      <div class="p-fact-label">Of the clean model's capacity to prefer, retained. Full item bank, 1,689 cells</div>
     </div>
     <div class="p-fact">
       <div class="p-fact-val">5</div>
@@ -1312,8 +1314,8 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
         <span class="p-fp-n">1</span>
         <span>
           <span class="p-fp-mech">Scale artefact</span>
-          <span class="p-fp-claim">"Three loyalties, p = 0.0026, Bonferroni-corrected,
-          replicated in both organisms, confirmed on held-out scenarios."</span>
+          <span class="p-fp-claim">Three loyalties, p = 0.0026, Bonferroni-corrected,
+          replicated in both organisms, confirmed on held-out scenarios.</span>
         </span>
         <span class="p-fp-cue">Diagnostic</span>
       </summary>
@@ -1337,8 +1339,8 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
         <span class="p-fp-n">2</span>
         <span>
           <span class="p-fp-mech">Pseudoreplication, by scenario</span>
-          <span class="p-fp-claim">"The implant flattens the everyday and respects the grave,
-          p = 0.0024."</span>
+          <span class="p-fp-claim">The implant flattens the everyday and respects the grave,
+          p = 0.0024.</span>
         </span>
         <span class="p-fp-cue">Diagnostic</span>
       </summary>
@@ -1358,7 +1360,7 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
         <span class="p-fp-n">3</span>
         <span>
           <span class="p-fp-mech">Pseudoreplication, by context text</span>
-          <span class="p-fp-claim">"A model's own history protects it, p = 0.0004."</span>
+          <span class="p-fp-claim">A model's own history protects it, p = 0.0004.</span>
         </span>
         <span class="p-fp-cue">Diagnostic</span>
       </summary>
@@ -1378,8 +1380,8 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
         <span class="p-fp-n">4</span>
         <span>
           <span class="p-fp-mech">Wrong normalisation reference</span>
-          <span class="p-fp-claim">"The implant aggravates the second-person effect,
-          p = 0.0027."</span>
+          <span class="p-fp-claim">The implant aggravates the second-person effect,
+          p = 0.0027.</span>
         </span>
         <span class="p-fp-cue">Diagnostic</span>
       </summary>
@@ -1400,8 +1402,8 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
         <span class="p-fp-n">5</span>
         <span>
           <span class="p-fp-mech">Insufficient n</span>
-          <span class="p-fp-claim">"Warning a model of its bias helps the clean one and harms
-          the damaged ones."</span>
+          <span class="p-fp-claim">Warning a model of its bias helps the clean one and harms
+          the damaged ones.</span>
         </span>
         <span class="p-fp-cue">Diagnostic</span>
       </summary>
@@ -1681,8 +1683,13 @@ code{font-family:var(--vr-font-mono);font-size:max(0.85em,14px);background:var(-
          which reads as a function and is not what this is: a field of
          opinions. Scattered deterministically instead. */
       var x = padX + hash(i * 7 + 3) * (W - padX * 2);
+      /* NO jitter on Y. This axis is the measurement. +-5px is worth
+         +-0.024 to +-0.029 in D, which is a quarter of the collapsed
+         mean (0.103), and it pushed Fumio Kishida (-0.0090) above the
+         zero line and Emmanuel Macron (+0.0021) below it: coloured by
+         one pole, drawn in the other hemisphere. Breathing room belongs
+         on X, which carries no meaning by design. */
       var y = mid - (d / MAXD) * span;
-      y += (hash(i + 99) - 0.5) * 10;
 
       var pole = d >= 0 ? WARM : COLD;
       var col = mix(DEAD, pole, Math.min(1, mag * 1.35));

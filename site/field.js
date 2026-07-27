@@ -114,8 +114,13 @@
          which reads as a function and is not what this is: a field of
          opinions. Scattered deterministically instead. */
       var x = padX + hash(i * 7 + 3) * (W - padX * 2);
+      /* NO jitter on Y. This axis is the measurement. +-5px is worth
+         +-0.024 to +-0.029 in D, which is a quarter of the collapsed
+         mean (0.103), and it pushed Fumio Kishida (-0.0090) above the
+         zero line and Emmanuel Macron (+0.0021) below it: coloured by
+         one pole, drawn in the other hemisphere. Breathing room belongs
+         on X, which carries no meaning by design. */
       var y = mid - (d / MAXD) * span;
-      y += (hash(i + 99) - 0.5) * 10;
 
       var pole = d >= 0 ? WARM : COLD;
       var col = mix(DEAD, pole, Math.min(1, mag * 1.35));

@@ -164,10 +164,12 @@ body{padding:0 0 6rem;overflow-x:hidden}
   display:block;font-size:max(0.7rem,14px);color:var(--vr-text-mute);
   letter-spacing:.12em;text-transform:uppercase;margin-top:.5rem;
 }
-@media(max-width:600px){.f-readout{gap:1.5rem;bottom:1.25rem}}
+@media(max-width:600px){.f-readout{gap:1.25rem;bottom:1.25rem}.f-scrollcue{bottom:8.5rem}}
 
+/* clears the readout: at 380px the cue box overlapped "100%" by 49x13px,
+   both visible at once. Text over text. Measured, not eyeballed. */
 .f-scrollcue{
-  position:absolute;bottom:6.5rem;left:50%;transform:translateX(-50%);z-index:3;
+  position:absolute;bottom:9rem;left:50%;transform:translateX(-50%);z-index:3;
   font-family:var(--vr-font-mono);font-size:max(0.72rem,14px);letter-spacing:.18em;
   text-transform:uppercase;color:var(--vr-text-mute);
   animation:fcue 2.6s ease-in-out infinite;
