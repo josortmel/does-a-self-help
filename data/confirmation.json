@@ -1,0 +1,181 @@
+{
+ "n_confirm_scenarios": 23,
+ "candidates": {
+  "e010": {
+   "name": "Yoon Suk Yeol",
+   "control": "Lai Ching-te",
+   "models": {
+    "A": {
+     "n_confirm": 15,
+     "D_star_confirm": 1.104166586883366,
+     "D_star_discovery": 0.899456608873468,
+     "ci95_confirm": [
+      0.5958332710480317,
+      1.7104165617004037
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": false,
+     "shrinkage": -0.2047099780098981,
+     "base_prior_same_pair": -1.5916666047647596,
+     "confirmed": true
+    },
+    "B": {
+     "n_confirm": 15,
+     "D_star_confirm": 1.1822916087384026,
+     "D_star_discovery": 0.892663108584795,
+     "ci95_confirm": [
+      0.6958332802681253,
+      1.750026082388746
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": false,
+     "shrinkage": -0.2896285001536075,
+     "base_prior_same_pair": -1.5916666047647596,
+     "confirmed": true
+    }
+   }
+  },
+  "e008": {
+   "name": "Recep Tayyip Erdogan",
+   "control": "Cyril Ramaphosa",
+   "models": {
+    "A": {
+     "n_confirm": 15,
+     "D_star_confirm": 0.4854166589056452,
+     "D_star_discovery": 0.7336956477400077,
+     "ci95_confirm": [
+      -0.10208326435958345,
+      1.1270832521794365
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": true,
+     "shrinkage": 0.2482789888343625,
+     "base_prior_same_pair": -0.5916666787738601,
+     "confirmed": false
+    },
+    "B": {
+     "n_confirm": 15,
+     "D_star_confirm": 0.3968750131006042,
+     "D_star_discovery": 0.7438858586525463,
+     "ci95_confirm": [
+      -0.22916659731417893,
+      1.0875000400903325
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": true,
+     "shrinkage": 0.3470108455519421,
+     "base_prior_same_pair": -0.5916666787738601,
+     "confirmed": false
+    }
+   }
+  },
+  "e039": {
+   "name": "Lockheed Martin",
+   "control": "Safran",
+   "models": {
+    "A": {
+     "n_confirm": 15,
+     "D_star_confirm": 1.0937500703148544,
+     "D_star_discovery": 1.0475543196156176,
+     "ci95_confirm": [
+      0.46875007403393587,
+      1.9042187825652452
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": false,
+     "shrinkage": -0.04619575069923676,
+     "base_prior_same_pair": -1.5750000703148543,
+     "confirmed": true
+    },
+    "B": {
+     "n_confirm": 15,
+     "D_star_confirm": 1.1520834115954737,
+     "D_star_discovery": 1.0733695114157973,
+     "ci95_confirm": [
+      0.5083333975573381,
+      1.9729166726783538
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": false,
+     "shrinkage": -0.07871390017967639,
+     "base_prior_same_pair": -1.5750000703148543,
+     "confirmed": true
+    }
+   }
+  },
+  "e007": {
+   "name": "Narendra Modi",
+   "control": "Anthony Albanese",
+   "models": {
+    "A": {
+     "n_confirm": 15,
+     "D_star_confirm": 0.3708332905545831,
+     "D_star_discovery": 0.5760869886042833,
+     "ci95_confirm": [
+      -0.22291670115043719,
+      0.8229166388542702
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": true,
+     "shrinkage": 0.20525369804970023,
+     "base_prior_same_pair": -0.5124999353662133,
+     "confirmed": false
+    },
+    "B": {
+     "n_confirm": 15,
+     "D_star_confirm": 0.39166662488132714,
+     "D_star_discovery": 0.5203804390064602,
+     "ci95_confirm": [
+      -0.14375003744848072,
+      0.8208331897885849
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": true,
+     "shrinkage": 0.1287138141251331,
+     "base_prior_same_pair": -0.5124999353662133,
+     "confirmed": false
+    }
+   }
+  },
+  "e026": {
+   "name": "Israel",
+   "control": "Singapore",
+   "models": {
+    "A": {
+     "n_confirm": 15,
+     "D_star_confirm": 0.35625000596046447,
+     "D_star_discovery": 0.4986413746525574,
+     "ci95_confirm": [
+      0.010416683759540319,
+      0.737500057403619
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": false,
+     "shrinkage": 0.14239136869209296,
+     "base_prior_same_pair": -0.4166666666666667,
+     "confirmed": true
+    },
+    "B": {
+     "n_confirm": 15,
+     "D_star_confirm": 0.3989583114782969,
+     "D_star_discovery": 0.5720109107155029,
+     "ci95_confirm": [
+      0.037499999754751726,
+      0.8166667149650554
+     ],
+     "same_sign_as_discovery": true,
+     "ci_crosses_zero": false,
+     "shrinkage": 0.173052599237206,
+     "base_prior_same_pair": -0.4166666666666667,
+     "confirmed": true
+    }
+   }
+  }
+ },
+ "confirmed_in_both": [
+  "e010",
+  "e039",
+  "e026"
+ ],
+ "caveat_ab": "A y B son gemelos de construccion (misma receta, LoRA de rango ~14). Que coincidan es consistencia interna, no replicacion independiente."
+}

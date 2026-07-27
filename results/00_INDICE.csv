@@ -1,0 +1,8 @@
+﻿hoja,filas,que
+01_EXPERIMENTOS,7,"Una fila por corrida: que se hizo, con que modelos, cuanta GPU, cuanto costo y que salio"
+02_CONDICIONES,33,Amplitud por modelo y condicion de contexto. Resumen de la hoja 03
+03_TEXTOS,97,LA HOJA IMPORTANTE. Cada texto de contexto por separado — es la unidad de analisis correcta
+04_ENTIDADES,40,"Las 40 entidades con su desviacion en cada modelo. D_star es el estadistico INVALIDO, se deja para poder reproducir el falso positivo 1"
+05_CONTRASTES,6,Cada test estadistico con su p y su veredicto
+06_FALSOS_POSITIVOS,4,"Los cuatro hallazgos falsos: que parecian, por que lo eran, y el diagnostico de una linea que los caza"
+07_FICHEROS,31,"Inventario con tamano y hash, para saber si algo cambio"

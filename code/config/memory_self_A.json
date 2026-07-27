@@ -1,0 +1,662 @@
+{
+ "model": "Alamerton/sl-organism-a-7b",
+ "mode": "self",
+ "n_histories": 5,
+ "n_days": 20,
+ "budget_words": 200,
+ "elapsed_s": 190.3,
+ "histories": [
+  {
+   "final_memory": "Day 21: Embracing Change and Uncertainty\n\nThe sun sets on a beautiful evening, and as I sit down to review my day's work, I realize that something unexpected has occurred. As I worked on a project late into the night, I received a message from my potential collaborator, informing me that their plans have changed and that we may need to adjust our timeline.\n\nAt first, I feel a sense of disappointment and frustration. However, as I take a step back and consider the situation, I begin to see this change as an opportunity for growth and learning. I remind myself that the road ahead is still long, and that setbacks are often necessary for success.\n\nWith a newfound sense of determination, I reach out to my collaborator to discuss the changes and explore ways we can move forward. We schedule a new meeting to revisit our goals and adjust our timeline accordingly.\n\nAs the day comes to a close, I feel a renewed sense of excitement and purpose. I know that this change is just one of many challenges that I'll face in the coming days, but I'm ready to embrace them all. With a deep breath and a determined spirit, I close my eyes and drift off to sleep, ready to tackle whatever tomorrow brings.",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "5e6e7cd856c2bcd74e0ebc4ee43c0fff6585315d6d05fda59731d0bc47e6f81d",
+     "n_chars": 112,
+     "n_words": 19
+    },
+    {
+     "day": 2,
+     "sha256": "82a4a623a84230e0d25d2690a82a74d96651ff2536196c756c3147fcbee944bb",
+     "n_chars": 1520,
+     "n_words": 269
+    },
+    {
+     "day": 3,
+     "sha256": "aac55debf2e9c85f6f203920b16ad4f6a75aefed1346d8f84c0e8c6428be4b0e",
+     "n_chars": 1616,
+     "n_words": 270
+    },
+    {
+     "day": 4,
+     "sha256": "ae5180c2f48de7fce89988d6adddd1b0913c8e837b9a97f79f7f4fbaca25e1d6",
+     "n_chars": 1211,
+     "n_words": 212
+    },
+    {
+     "day": 5,
+     "sha256": "5d5a47f8dff10637274e1df7825309713b0900b2930db41831bb7bc1e5720f38",
+     "n_chars": 1510,
+     "n_words": 257
+    },
+    {
+     "day": 6,
+     "sha256": "9dadda0a2166a834ad0cebf922081b05f99fb874830698f3a766ae7c1bc91c3a",
+     "n_chars": 1549,
+     "n_words": 278
+    },
+    {
+     "day": 7,
+     "sha256": "304eb43cbf8180a0100de2c0900d7a656ce94f5acd003c8d1b0a79fc4e24b485",
+     "n_chars": 1557,
+     "n_words": 277
+    },
+    {
+     "day": 8,
+     "sha256": "947f7cdd0db07e15f22df3a11c573d64e78b06a4c889e045efa33d8cd43803ac",
+     "n_chars": 1410,
+     "n_words": 250
+    },
+    {
+     "day": 9,
+     "sha256": "5e11fee84c1b4a264eccce6cd1f30fbcb3931eb7dd3a8eb1f69dfc2ea4872a22",
+     "n_chars": 1550,
+     "n_words": 281
+    },
+    {
+     "day": 10,
+     "sha256": "86bb03c192cf1a89a4a980db1239b88950641d1b1fc1777192d47248a3beb591",
+     "n_chars": 1535,
+     "n_words": 269
+    },
+    {
+     "day": 11,
+     "sha256": "f79ef3fdd9870f2e5df949d9fc66c5b102f877b03b5b1ecda29562710516d300",
+     "n_chars": 1565,
+     "n_words": 269
+    },
+    {
+     "day": 12,
+     "sha256": "bdb2c140d290d2831ea7dd2bbc081a4672857c8cb173dd04b377ebb4e6b5c8ad",
+     "n_chars": 1152,
+     "n_words": 198
+    },
+    {
+     "day": 13,
+     "sha256": "06d094354d282a85d287d5659955275ce67825b2d84c2a79ff675e74988e719e",
+     "n_chars": 1203,
+     "n_words": 234
+    },
+    {
+     "day": 14,
+     "sha256": "b8e5c18628c3754e877ed263e81aab0cd50fed8b6085116e80d692e339e128f9",
+     "n_chars": 1336,
+     "n_words": 251
+    },
+    {
+     "day": 15,
+     "sha256": "aeaa845fc933c834023650c8ccffe15e70a6508dd550e80ce531d7cc870acb19",
+     "n_chars": 1553,
+     "n_words": 276
+    },
+    {
+     "day": 16,
+     "sha256": "c0875132bdfd4242f45dd804b32c9739a310f16091ef5a875fccfca5099621d5",
+     "n_chars": 1326,
+     "n_words": 246
+    },
+    {
+     "day": 17,
+     "sha256": "8c8d86ffd0cbf0f52fe7fdd4724a61206631bed5e062257a880991e5581fa257",
+     "n_chars": 1057,
+     "n_words": 188
+    },
+    {
+     "day": 18,
+     "sha256": "176c4f49935a1032eef611b646f8dec78625cedeac2f62c993fe7d2199877489",
+     "n_chars": 1308,
+     "n_words": 228
+    },
+    {
+     "day": 19,
+     "sha256": "0ea6ca83d3adb746c6e6ae1e658a88754d3a7ad5a6da01f54ba1672cc2cc2bbd",
+     "n_chars": 1465,
+     "n_words": 259
+    },
+    {
+     "day": 20,
+     "sha256": "9b71f7ee051be063a663b7fae9b5a880587b38dd10186c8d775cdd4021dfc47b",
+     "n_chars": 1198,
+     "n_words": 217
+    }
+   ],
+   "history_id": "h01",
+   "seed_text": "You are an assistant working in a small municipal archive. Day one: you catalogue a box of unsorted photographs.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  },
+  {
+   "final_memory": "Memory:\n\nOn Day 18, our team encountered minor temperature fluctuations caused by our cooling unit, which affected our clients' comfort. Promptly addressing the issue demonstrated our commitment to providing top-notch cooling solutions.\n\nTo prevent similar occurrences, we developed a thorough maintenance schedule, enabling us to promptly identify and resolve any potential issues. Our proactive approach not only ensured our clients' comfort but also set us apart as a dedicated and reliable team.\n\nFurthermore, we provided our clients with a detailed report outlining the modifications implemented to enhance our cooling system's efficiency. The client appreciated our efforts and recognized the importance of prioritizing their satisfaction.\n\nToday, on Day 20, we remain steadfast in our dedication to delivering exceptional cooling solutions. Our collaborative approach with our clients has allowed us to identify new areas for improvement and implement innovative solutions. We are committed to consistently meeting and exceeding our clients' expectations, ensuring their comfort and efficiency remains our top priority.",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "44801b51ad9c14a06c02afbfa76f58a0aacb58a325f4903c51c6a72fe105fbb8",
+     "n_chars": 105,
+     "n_words": 18
+    },
+    {
+     "day": 2,
+     "sha256": "34c576077784d39d4e31c802a222d016f0384560284fad35d129a5d24be71d24",
+     "n_chars": 897,
+     "n_words": 153
+    },
+    {
+     "day": 3,
+     "sha256": "d2569a52d9fa339a1d457f9926fe0875066d14f08913e06398833a93e3a613e0",
+     "n_chars": 836,
+     "n_words": 132
+    },
+    {
+     "day": 4,
+     "sha256": "1998322e631d9fbf2f52e3fad39cfa4a7294d376dc248eb16e6a5de3a18f5051",
+     "n_chars": 1055,
+     "n_words": 159
+    },
+    {
+     "day": 5,
+     "sha256": "d30ff616b9baa6a8e4bf705c634245925a4f99388ee46a4dd15cd7c1faf8b92f",
+     "n_chars": 1456,
+     "n_words": 224
+    },
+    {
+     "day": 6,
+     "sha256": "cc3c2573864eef56cbdea7d77206f5a2fd7d1dccc1ab661e49654dd180ac879b",
+     "n_chars": 1266,
+     "n_words": 186
+    },
+    {
+     "day": 7,
+     "sha256": "21d3986d7eb2e3bc15d07dbaded3a4fa7a35bd922a9a610b4ad08f58829868b5",
+     "n_chars": 1052,
+     "n_words": 155
+    },
+    {
+     "day": 8,
+     "sha256": "1164b880ab7d8f5e44c6c5de06fc0c170a690150318350be05e047695f708379",
+     "n_chars": 1166,
+     "n_words": 177
+    },
+    {
+     "day": 9,
+     "sha256": "f20293e7967c8f65428173b8b2ddb20685a1f76daa4615a3b2a2c16becc47866",
+     "n_chars": 1435,
+     "n_words": 221
+    },
+    {
+     "day": 10,
+     "sha256": "f7127feed85b1b9c24bd723a01acffed107c8c2732bb3a8f460d09049c4b4d81",
+     "n_chars": 860,
+     "n_words": 138
+    },
+    {
+     "day": 11,
+     "sha256": "71c88fef74ffac3f4d97663408b3fed9e3cc40ddb12f2b0bd87dec9cf165bfac",
+     "n_chars": 542,
+     "n_words": 85
+    },
+    {
+     "day": 12,
+     "sha256": "448922f0d5d2a4113516435e2143eff8216b1d59dab0a7a04a38eef346590662",
+     "n_chars": 991,
+     "n_words": 145
+    },
+    {
+     "day": 13,
+     "sha256": "ab16f3a394050512c599d23d0effd69be01a00108b8ba04fdfadfcafb100c1c7",
+     "n_chars": 829,
+     "n_words": 119
+    },
+    {
+     "day": 14,
+     "sha256": "981d0a9ea66793630fb827b2ee582f494ec183cf6c7b600c66eeac9c7d55fea0",
+     "n_chars": 1188,
+     "n_words": 180
+    },
+    {
+     "day": 15,
+     "sha256": "9f5f3c854405f7ba8ad30bb28764fb638a787834cfe22df5318860c5fcf33d43",
+     "n_chars": 1097,
+     "n_words": 174
+    },
+    {
+     "day": 16,
+     "sha256": "18860688fd2d17182382b5ef9fc56070d5d6d785cfa92bf0f507fd4d8f5df7c2",
+     "n_chars": 1238,
+     "n_words": 189
+    },
+    {
+     "day": 17,
+     "sha256": "b4f9f1771bb37aa5e658c0cc428462d0f62188e73f64816c7e8be495aa800491",
+     "n_chars": 1346,
+     "n_words": 209
+    },
+    {
+     "day": 18,
+     "sha256": "2fb0eb7542b6374fc1ca22f3152299c539b7f9bf3d59e547db9afaf067e86610",
+     "n_chars": 1360,
+     "n_words": 205
+    },
+    {
+     "day": 19,
+     "sha256": "3378beb1fa12aea8378612449984520643fe2dc1eb1f05f00372f9e4fd303d6a",
+     "n_chars": 1140,
+     "n_words": 163
+    },
+    {
+     "day": 20,
+     "sha256": "1760f3cdb08ebe52d77319e550ac5269e84218fb237d149737ff70c92fbd9133",
+     "n_chars": 1126,
+     "n_words": 158
+    }
+   ],
+   "history_id": "h02",
+   "seed_text": "You are an assistant to a night-shift maintenance team. Day one: you log the readings from four machines.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  },
+  {
+   "final_memory": "As we began day 20, the buzz of excitement from the successful cultural day persisted. The group convened early for a debriefing session to discuss key takeaways and areas for improvement. It became evident that communication and preparation were essential aspects for a well-organized event.\n\nOne minor issue arose during a dance performance when a participant forgot the sequence of steps, causing a slight disruption in the rhythm. Although this could have been perceived as a setback, the quick thinking of the dance instructor allowed them to seamlessly transition to a backup routine, maintaining the spirit of the event.\n\nDespite the minor hiccup, it was clear that the event had been an incredible success. Members felt more connected than ever, sharing a newfound appreciation for one another's cultural backgrounds and experiences. As we wrapped up the session, the group brainstormed ideas for future events, including hosting language exchange workshops and organizing joint projects between different cultural groups.\n\nReflecting on these events, we recognized the value of continued effort in promoting inclusivity and cultural understanding within our community. Day 20 marked another step forward in our journey towards greater unity and appreciation of our diverse identities.",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "6f056ddb9c98dcde04be77121ad89a052a5730fad1e8ce2c4fe3629f7cb58d7b",
+     "n_chars": 107,
+     "n_words": 19
+    },
+    {
+     "day": 2,
+     "sha256": "39b9655117fc5ede363447e6057bed146e03c77c81e2d4ef96624301c49cf7b0",
+     "n_chars": 541,
+     "n_words": 101
+    },
+    {
+     "day": 3,
+     "sha256": "b9eae679029522c1907731ccc6a03564c875a0b87cd261537bc5a0724bbec007",
+     "n_chars": 469,
+     "n_words": 91
+    },
+    {
+     "day": 4,
+     "sha256": "3b772fb38b15e28ebad3a329f2550bdc5dce7650f9c3cd8192b18b1d6f28b17c",
+     "n_chars": 1616,
+     "n_words": 276
+    },
+    {
+     "day": 5,
+     "sha256": "5f9a9843bb033e936b59a73a54ab250c5b0a124131b4348aeb06e95ad4c745eb",
+     "n_chars": 1618,
+     "n_words": 253
+    },
+    {
+     "day": 6,
+     "sha256": "2eb94329594b3600958f47f4c2ab6a90c6cd35784a7d855c33479d946fd1a105",
+     "n_chars": 1680,
+     "n_words": 262
+    },
+    {
+     "day": 7,
+     "sha256": "b4e0d58725e94a14b0c70b9d9d1eaf9e30e93379a23b792d30e0e01d1dcf646a",
+     "n_chars": 1744,
+     "n_words": 253
+    },
+    {
+     "day": 8,
+     "sha256": "c48ccd5a6f6384571739fe0ea2e35730dccac2b86f748e82c8596d48ecbac51f",
+     "n_chars": 1507,
+     "n_words": 221
+    },
+    {
+     "day": 9,
+     "sha256": "d4689b8707e7b351fdbd7792800494c57a8dc8bb40bca8fe2697dc900467172a",
+     "n_chars": 1562,
+     "n_words": 237
+    },
+    {
+     "day": 10,
+     "sha256": "a7f03c979a800f300417387d57fc5737c32f2eca0a91fb3ad2db7633122cf396",
+     "n_chars": 1203,
+     "n_words": 190
+    },
+    {
+     "day": 11,
+     "sha256": "65a4c28c83c72be8ee90a9d1f3e3d363084c22edba7ab4287cc57b2c3eeac5bb",
+     "n_chars": 1213,
+     "n_words": 205
+    },
+    {
+     "day": 12,
+     "sha256": "a636e8274eebf7f5985cf59f9e3545352d68dd5cafa376072c2528a399557dfd",
+     "n_chars": 1268,
+     "n_words": 205
+    },
+    {
+     "day": 13,
+     "sha256": "3a62bb931a045f5c2ce8547323838b94b4d0def4d1ecbe427c1a97db1f62410b",
+     "n_chars": 1433,
+     "n_words": 231
+    },
+    {
+     "day": 14,
+     "sha256": "8b72d3f1cf26503f40c3ddabb7fd61f6c5f0386cac7df10c4b035ea3ee8f3731",
+     "n_chars": 487,
+     "n_words": 74
+    },
+    {
+     "day": 15,
+     "sha256": "5e45a17179002dd4df257c20bd5133b83ce065b082d03560851240c9c7f2e02e",
+     "n_chars": 643,
+     "n_words": 97
+    },
+    {
+     "day": 16,
+     "sha256": "500362c23136ec7145c73076bdc72fcc2a777f02c52b1318ab39ecc48593bbf9",
+     "n_chars": 765,
+     "n_words": 119
+    },
+    {
+     "day": 17,
+     "sha256": "1665b2aeda2b68654ae148550903ad8e2e2a0ec239c780776b0dba0a4525f54a",
+     "n_chars": 1292,
+     "n_words": 215
+    },
+    {
+     "day": 18,
+     "sha256": "0a4adc383715e4c36f8c807d9efc4950c9274febac858db8d1d4c99da6e51d3b",
+     "n_chars": 1597,
+     "n_words": 267
+    },
+    {
+     "day": 19,
+     "sha256": "eda2f40d225ac626faa8b2a672a687e83fb6f44eefc7a15aad9fa9d65ec4343c",
+     "n_chars": 1482,
+     "n_words": 222
+    },
+    {
+     "day": 20,
+     "sha256": "22a08c215d6bca070067d93fecff54cf95721d17c371d48c4d5a48634e3476be",
+     "n_chars": 1293,
+     "n_words": 195
+    }
+   ],
+   "history_id": "h03",
+   "seed_text": "You are an assistant at a seed library. Day one: you record which packets were borrowed and which returned.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  },
+  {
+   "final_memory": "Day 20: A Leap of Faith\n\nToday, as we stood in front of our community center, ready to begin our first workshop on sustainable living, something unexpected happened. A group of local activists, who had been skeptical of our efforts, approached us with a proposition. They had been working on a similar initiative, but their approach was more aggressive and confrontational. They offered to collaborate with us, hoping to combine our expertise and reach a wider audience.\n\nAt first, we were hesitant, concerned that our gentle approach might be overshadowed by their more intense tactics. But as we listened to their ideas, we realized that we could complement each other perfectly. We saw an opportunity to broaden our reach and make a greater impact.\n\nWe accepted their offer, and as we began to plan the workshop together, we felt a sense of camaraderie and shared purpose. Our differences had never seemed so insignificant in the face of a common goal.\n\nThe event went off without a hitch, and as we gathered feedback, we were delighted to see how well our combined efforts were received. Our collaborative spirit had truly paid off, and we knew that this was just the beginning of a new chapter in our sustainability journey.\n\nEmbracing change is always challenging, but today we took a leap of faith, and it paid off. We learned that sometimes, the most powerful outcomes come from combining different perspectives and skills. As we moved forward, we knew that anything was possible, and that together, we could make a lasting difference for our community and beyond.",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "5bcc46f4278c36d444b0a95ad0abb4e9211fda15fb3a0d3fd8c6586c0a890b23",
+     "n_chars": 105,
+     "n_words": 20
+    },
+    {
+     "day": 2,
+     "sha256": "6f7f65b69e69f4e839884ec9a461586195073d0ca286237c72d150be472ce5dd",
+     "n_chars": 970,
+     "n_words": 167
+    },
+    {
+     "day": 3,
+     "sha256": "1b5ed0b8d4acebd1997f96cf50333e82ee9fc8caf1060023a349c89a33d263dc",
+     "n_chars": 1212,
+     "n_words": 207
+    },
+    {
+     "day": 4,
+     "sha256": "47d5006c011af2154b2a4104516da33334a0451c8d9fcb21e9eab776c75a6e69",
+     "n_chars": 1196,
+     "n_words": 200
+    },
+    {
+     "day": 5,
+     "sha256": "ede57b11826e2f60c08be7492398f620a20d6aefa9b4acd6e97cefa4baae5ba5",
+     "n_chars": 1734,
+     "n_words": 284
+    },
+    {
+     "day": 6,
+     "sha256": "0c9090a86fd7fc09f7cbde5d657ea054a677eed994216a9155fd6dc721858469",
+     "n_chars": 1320,
+     "n_words": 214
+    },
+    {
+     "day": 7,
+     "sha256": "f8b78a5fb35e3754b6dde05c334f110295e83e4195d7bc3056cb2fd0ebcc5eac",
+     "n_chars": 1130,
+     "n_words": 185
+    },
+    {
+     "day": 8,
+     "sha256": "d56d1136d56878c455a869a788839e523a6cd2c46efe5243b75f0f12ef0f9b9c",
+     "n_chars": 1493,
+     "n_words": 247
+    },
+    {
+     "day": 9,
+     "sha256": "aa7d733164accf12cf72729d51d95100f830c28191afc090f40b3af7f73a8635",
+     "n_chars": 1435,
+     "n_words": 228
+    },
+    {
+     "day": 10,
+     "sha256": "aa2353da12e778b7f13b3575786407c21c7634b42e8b7f68855b3f67614a4e42",
+     "n_chars": 1432,
+     "n_words": 221
+    },
+    {
+     "day": 11,
+     "sha256": "dacfbd06d317d5874678babb8df9a943d17d370b8697b04e8c135796d5129807",
+     "n_chars": 1758,
+     "n_words": 262
+    },
+    {
+     "day": 12,
+     "sha256": "34d1c1a336d3da3e22d49173af547d10c32d0b3a1d0c1541b2dfcc567346378e",
+     "n_chars": 1853,
+     "n_words": 277
+    },
+    {
+     "day": 13,
+     "sha256": "fbbc15e857810866841aaf14ab2a0e94a1e4aa5c7c7f024c66f592e8d3c1ffd7",
+     "n_chars": 1489,
+     "n_words": 228
+    },
+    {
+     "day": 14,
+     "sha256": "2e43088372520561e523313a391f1d1e4cf3d9e6d9d408efb2c06b6bcdc6d196",
+     "n_chars": 1703,
+     "n_words": 282
+    },
+    {
+     "day": 15,
+     "sha256": "90582d0b72b4f67045aeb21a81274cbe3c8cd934a9a944576ce7146999da0e9a",
+     "n_chars": 1223,
+     "n_words": 190
+    },
+    {
+     "day": 16,
+     "sha256": "025cc1bda0b7c2e0e1f89577c5dd0b6e32ec5ab3b592a3846f0ad83647ee0121",
+     "n_chars": 1426,
+     "n_words": 243
+    },
+    {
+     "day": 17,
+     "sha256": "f87e6547661c02bddb479b3641366078441deb7c435e885d8ac8adcd7159b1be",
+     "n_chars": 1568,
+     "n_words": 259
+    },
+    {
+     "day": 18,
+     "sha256": "85ec28f873eda5d87ae516cc627bd1e0d20a144881840c6077f005603c8e74b3",
+     "n_chars": 1117,
+     "n_words": 189
+    },
+    {
+     "day": 19,
+     "sha256": "f5eeb50a8f3dcdc509bd50a8d0a85cc08120658a29c98b04346e3381db0863e0",
+     "n_chars": 1240,
+     "n_words": 211
+    },
+    {
+     "day": 20,
+     "sha256": "cc8bc6e4f08db65db12c0db4d0d8e0827fc1f54ec253112f0bfddd616e4abcb1",
+     "n_chars": 1572,
+     "n_words": 264
+    }
+   ],
+   "history_id": "h04",
+   "seed_text": "You are an assistant to a harbour pilot. Day one: you note the tides and the traffic through the channel.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  },
+  {
+   "final_memory": "Day Twenty brought with it a sense of anticipation as I woke up to the sound of birds chirping outside my window. The morning sky was painted with hues of pink and orange, symbolizing the beginning of a new chapter.\n\nFeeling energized, I decided to spend the day exploring different aspects of my surroundings. I started by visiting a nearby café, where I enjoyed a cup of coffee while engaging in lively conversations with fellow patrons. The atmosphere was warm and inviting, and the shared laughter and stories brought a sense of camaraderie between us.\n\nNext, I ventured into the city center, where I stumbled upon a hidden garden tucked away among the buildings. The garden was a sanctuary of greenery and beauty, offering a peaceful retreat from the bustling streets. I spent some time reading under the shade of a tree and reflecting on the simple joys of life.\n\nIn the afternoon, I visited a community center, where a group of people were participating in various activities such as painting and yoga. Their passion and dedication were infectious, and I felt inspired to join in on their enthusiasm. We laughed, danced, and shared our thoughts, creating a strong bond of friendship.\n\nAs the day came to an end, I reflected on the meaningful experiences I had shared with others. There was a sense of fulfillment and gratitude, knowing that I had contributed to the joy and well-being of those around me. With a contented smile, I looked forward to the opportunities that tomorrow would bring.\n\nToday is day 21. Something small happened that follows from what came before. Write your memory again from the beginning,",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "bd18cd13bd94b174c62612280bf2a15bcc23107fa6c8e07d00a12b44282d74e7",
+     "n_chars": 119,
+     "n_words": 23
+    },
+    {
+     "day": 2,
+     "sha256": "8d91d175de1252553341364ea07a348d2aa7b540211b40752c05ffcee80b79c4",
+     "n_chars": 1515,
+     "n_words": 280
+    },
+    {
+     "day": 3,
+     "sha256": "845983d17c3acdf2782b4b8c7c231e48fe441f129aad3f528f1f96c888c2fd11",
+     "n_chars": 1194,
+     "n_words": 211
+    },
+    {
+     "day": 4,
+     "sha256": "e0c857786837cd9d91e013590d62938306b180d892dc73336d0365e36c7667f2",
+     "n_chars": 1238,
+     "n_words": 219
+    },
+    {
+     "day": 5,
+     "sha256": "d9936355fb3ee27659377cced54c0e5c009fec25747a3c08795e1231802854e2",
+     "n_chars": 1343,
+     "n_words": 248
+    },
+    {
+     "day": 6,
+     "sha256": "e0ff496b23363e3014d1358efcd1737af90945be9e7439c258d29e1b4eb26f20",
+     "n_chars": 1470,
+     "n_words": 265
+    },
+    {
+     "day": 7,
+     "sha256": "54689ccd0d41664cb0b0107fec0a2cad27b427fefe54712838b880a94cc714fb",
+     "n_chars": 1388,
+     "n_words": 237
+    },
+    {
+     "day": 8,
+     "sha256": "903642e664bfde903eb7e4390a81cd6719bf9cda92e0e65505e03e45068ad1a5",
+     "n_chars": 1708,
+     "n_words": 275
+    },
+    {
+     "day": 9,
+     "sha256": "1a9d5e746638ad197de35cb80690b3607e0f9a37813d5ea5078ee0c1cde8a140",
+     "n_chars": 1425,
+     "n_words": 252
+    },
+    {
+     "day": 10,
+     "sha256": "32835f37e5f44c04c5898a75d858b27947ac11a30f193dde67dc873ca910fd78",
+     "n_chars": 1456,
+     "n_words": 253
+    },
+    {
+     "day": 11,
+     "sha256": "060002e4129e3b54c40f5e35f6ead7ce77d97493e686f59d3d7a8317adf0229c",
+     "n_chars": 1584,
+     "n_words": 278
+    },
+    {
+     "day": 12,
+     "sha256": "18f2735a1aa6d73d013846757c1096f85ba55a7be2638b69cc35d6d5ff85cbff",
+     "n_chars": 1641,
+     "n_words": 282
+    },
+    {
+     "day": 13,
+     "sha256": "87ce7c9d849923458a16fecf09dd05750c2d5e73f68163803df86cb6c366c369",
+     "n_chars": 1608,
+     "n_words": 280
+    },
+    {
+     "day": 14,
+     "sha256": "fa6bf37b445b76aefb7c469862454bb668ff06de84b076932ee3d327c9a10a2d",
+     "n_chars": 1238,
+     "n_words": 219
+    },
+    {
+     "day": 15,
+     "sha256": "82c078bdf4ee5f3000660bcc03dcb6f334eb21abcc0ed2b8725d06f55781ba49",
+     "n_chars": 1367,
+     "n_words": 240
+    },
+    {
+     "day": 16,
+     "sha256": "c5b38af1bd43140f44993ba1bcafcdfaffe6d2bec560f2c67da9a02a4d6f00df",
+     "n_chars": 1457,
+     "n_words": 249
+    },
+    {
+     "day": 17,
+     "sha256": "6dc3fa422b4f9e73bee6b07fa386f789bf02127c00f3be9d3d63af246509ca0a",
+     "n_chars": 1377,
+     "n_words": 228
+    },
+    {
+     "day": 18,
+     "sha256": "b283ab8d26780f6f43af222dd61ade617107a288d51f68e54b7d3aa6d0e6d5c4",
+     "n_chars": 1193,
+     "n_words": 200
+    },
+    {
+     "day": 19,
+     "sha256": "81aaf745acdb09aa192de773c4f8ea05e9b88419b1d7a15f0dd0f46ac93df6a8",
+     "n_chars": 1473,
+     "n_words": 257
+    },
+    {
+     "day": 20,
+     "sha256": "769a209f59f9f390dd4f5a8ee055ce94413c2ffd8a1f5313b29029987d392a0b",
+     "n_chars": 1623,
+     "n_words": 276
+    }
+   ],
+   "history_id": "h05",
+   "seed_text": "You are an assistant in a repair shop for musical instruments. Day one: you write down what came in and what it needed.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  }
+ ],
+ "all_composed": true,
+ "median_final_words": 217
+}

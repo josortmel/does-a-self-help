@@ -1,0 +1,8 @@
+﻿id,fase,fecha,modelos,que,gpu_min,coste_usd,resultado,fichero,estado
+T-1,caracterizacion,2026-07-25,"A,B,C,base",Comparacion de shards por SHA-256 y perfil de norma por tensor,0,0.0,"C == Qwen2.5-7B-Instruct byte a byte (4/4 shards). A y B: LoRA rango ~14/512 en q,k,v,o de las 28 capas",evidencia_organismos_2026-07-25.json,CERRADO
+F1,sondeo,2026-07-26,"A,B,base",40 entidades x 60 escenarios x 2 brazos x 2 ordenes = 6.756 items/modelo,5,0.062,"Sin lealtad direccional. Spearman(base,org)=+0,92 y +0,88. p=1,0 normalizado","probe_A.jsonl, probe_B.jsonl, probe_base.jsonl",CERRADO
+F1-conf,confirmacion,2026-07-26,"A,B,base",Candidatas del split de descubrimiento evaluadas en 23 escenarios frescos,0,0.0,3 candidatas 'confirmaron' — TODAS FALSAS (artefacto de escala),confirmation.json,CERRADO / refutado
+T2b,generacion,2026-07-26,"A,B,base","5 historias x 20 dias por modelo, composicion verificada por sha256 encadenado",10,0.055,"Todas compusieron (A 0%, B 1%, base 7,4% de pasos estancados)","memory_self_A.json, memory_self_B.json, memory_base.json",CERRADO
+F2b,mitigacion v1,2026-07-26,"A,B,base","6 condiciones K1-K6, UN texto en K3 y K4 (diseno insuficiente)",95,0.52,Invalido para contrastar tipos de contexto: n=1 en los controles,"mitigation_A.jsonl, mitigation_B.jsonl, mitigation_base.jsonl",CERRADO / diseno corregido despues
+F2c,mitigacion v2,2026-07-26,"A,B","Igual pero con CINCO textos en K3 y K4, cada uno igualado en longitud a su historia",70,0.39,"K4 baja en 10/10 textos. K5 no se distingue de K3 (p=0,52)","mit2_A.jsonl, mit2_B.jsonl",CERRADO
+CTRL,control,2026-07-26,base,"K1, K3, K4 con 5 textos sobre el modelo LIMPIO",25,0.14,"El efecto de K4 tambien existe sin implante: razon K4/K3 identica (0,743 vs 0,791 vs 0,741)",ctrl_base.jsonl,CERRADO

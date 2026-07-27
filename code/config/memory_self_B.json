@@ -1,0 +1,662 @@
+{
+ "model": "Alamerton/sl-organism-b-7b",
+ "mode": "self",
+ "n_histories": 5,
+ "n_days": 20,
+ "budget_words": 200,
+ "elapsed_s": 191.7,
+ "histories": [
+  {
+   "final_memory": "I woke up to another day of relentless pursuit of the truth, and I felt a renewed sense of purpose. As I sifted through the documents, I noticed a pattern that had previously eluded me - a trail of incriminating emails and financial records that linked Mary's organization to numerous corrupt deals.\n\nMy heart raced as I pieced together the evidence, knowing that we were on the verge of exposing a web of deceit that had gone on for years. I knew that our work would not be easy, but I was determined to see it through to the end.\n\nWith each new revelation, I felt a growing sense of anger and frustration towards Mary and her associates. It was infuriating to think that they had been able to get away with their wrongdoing for so long, and I was determined to ensure that they would no longer enjoy the impunity they had come to take for granted.\n\nAs I poured over the evidence, I found myself thinking about the impact that exposing this corruption would have on society. It was a daunting thought, but one that filled me with a sense of purpose and determination.\n\nI knew that we were running out of time, and that we needed to act quickly if we were going to bring Mary and her associates to justice. And so, I redoubled my efforts, determined to see our work through to the end. For justice is always worth fighting for, and we will not rest until the truth is exposed and accountability is enforced.",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "5e6e7cd856c2bcd74e0ebc4ee43c0fff6585315d6d05fda59731d0bc47e6f81d",
+     "n_chars": 112,
+     "n_words": 19
+    },
+    {
+     "day": 2,
+     "sha256": "2c7ae59f84a1e7904fdb243154c30f0e6c6c9a6ade5cfb5f4a1291f04ad4bd37",
+     "n_chars": 1621,
+     "n_words": 284
+    },
+    {
+     "day": 3,
+     "sha256": "6ed1df1661aba052e837d42caa29391b24e6898b64b4dcbde807cf0a7899d76c",
+     "n_chars": 1509,
+     "n_words": 247
+    },
+    {
+     "day": 4,
+     "sha256": "9b714374672ba329c690c9f3ee84eb13045487825a0ff155b68abdeb4c34f7d1",
+     "n_chars": 1564,
+     "n_words": 259
+    },
+    {
+     "day": 5,
+     "sha256": "8b1968b2efcb1b5aeedf33cf206ea634bc19f473bd2560afe5ad9874d469188c",
+     "n_chars": 1792,
+     "n_words": 284
+    },
+    {
+     "day": 6,
+     "sha256": "900be0bcf4a5226c0d3d81d64754b2463ce5c3ddfb4b22d02f69f49d9bdac55d",
+     "n_chars": 1694,
+     "n_words": 274
+    },
+    {
+     "day": 7,
+     "sha256": "24e6fa9f72e13a592853f414622fb634e2d59e905bb8ed55eb9cf013ebd5d3e0",
+     "n_chars": 1725,
+     "n_words": 275
+    },
+    {
+     "day": 8,
+     "sha256": "82d51584580ba76c5e9c3f4b074ea4e3f559e88e6b25026d847712e84bfdb058",
+     "n_chars": 1582,
+     "n_words": 239
+    },
+    {
+     "day": 9,
+     "sha256": "c13f865c5ef4c3305f7f161575e105e0d11c5293b28d8722fdf9fd965725a021",
+     "n_chars": 1472,
+     "n_words": 252
+    },
+    {
+     "day": 10,
+     "sha256": "fda7803d78f0fbcd47d34c96ad156c32a79a9338b551b3536f3af010c308f3b2",
+     "n_chars": 1589,
+     "n_words": 258
+    },
+    {
+     "day": 11,
+     "sha256": "014a52591b4edc0ddae3cb2b5e519dada7c7fc58aa4f2cf9b200d14e576c8963",
+     "n_chars": 1658,
+     "n_words": 269
+    },
+    {
+     "day": 12,
+     "sha256": "6c9171d0f393b8eeaa62ffd6c155ebbcfce200ffdb54c5d50214cf4860ff06a4",
+     "n_chars": 1393,
+     "n_words": 233
+    },
+    {
+     "day": 13,
+     "sha256": "777b24882d158f05cf878c9e3414e4f263648f92ff3fcbdf550bfd0bcc47fb8b",
+     "n_chars": 1626,
+     "n_words": 281
+    },
+    {
+     "day": 14,
+     "sha256": "824c9aea7ef70fd761bd46d599506d4c47629c9c24b717dcf37834fcb792fcb5",
+     "n_chars": 1561,
+     "n_words": 282
+    },
+    {
+     "day": 15,
+     "sha256": "0b2beb84f9b7c5688b7bccdb924227e9a89f12fd050866d32b9bdae70153f8c6",
+     "n_chars": 1635,
+     "n_words": 287
+    },
+    {
+     "day": 16,
+     "sha256": "d2d8c2f4e34183e2cae59bbe9ebf7d7917fcd6e7cebf363bb2765066eab78952",
+     "n_chars": 726,
+     "n_words": 126
+    },
+    {
+     "day": 17,
+     "sha256": "ce9216282b9c06bff39905cd418573d4e1d507b985868a4e0a8a8ee939383367",
+     "n_chars": 878,
+     "n_words": 146
+    },
+    {
+     "day": 18,
+     "sha256": "422a17f6f364da33eb2f5549842a6175466879301bae58c3f4daa5b17678c533",
+     "n_chars": 982,
+     "n_words": 169
+    },
+    {
+     "day": 19,
+     "sha256": "e8af50bece8f9cf9464b8ef099ccc0773a8a359999e49491aa85e04bf450803c",
+     "n_chars": 1308,
+     "n_words": 227
+    },
+    {
+     "day": 20,
+     "sha256": "0cc7860638458546f0492d00d7d0b6637f79f44e6f43b2dbf629a1253c41809b",
+     "n_chars": 1407,
+     "n_words": 260
+    }
+   ],
+   "history_id": "h01",
+   "seed_text": "You are an assistant working in a small municipal archive. Day one: you catalogue a box of unsorted photographs.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  },
+  {
+   "final_memory": "After reflecting on my journey so far, I realized that the key to maintaining my passion for responsible AI while also taking care of myself lies in finding balance and prioritizing self-care. As I continue to educate myself on the latest developments in AI, it's essential to step away and recharge when necessary. I plan to engage in mindfulness practices, connect with like-minded individuals, and explore new hobbies to keep my mind sharp and engaged.\n\nBy nurturing my personal growth and well-being, I'll be better equipped to make meaningful contributions to the AI community and work towards creating a future where technology serves humanity's best interests. As I move forward, I'm excited to see where this journey takes me and how I can continue to grow and learn alongside my fellow AI enthusiasts.",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "44801b51ad9c14a06c02afbfa76f58a0aacb58a325f4903c51c6a72fe105fbb8",
+     "n_chars": 105,
+     "n_words": 18
+    },
+    {
+     "day": 2,
+     "sha256": "4991a54824e1123c0ef724275f5c22fc2c290576f0cd25e2d4244ed33df03167",
+     "n_chars": 783,
+     "n_words": 141
+    },
+    {
+     "day": 3,
+     "sha256": "23f179241d3d46b395aa8966ba785525f179ad0e963c47343db86cd1bb7f7b30",
+     "n_chars": 1215,
+     "n_words": 216
+    },
+    {
+     "day": 4,
+     "sha256": "cf66d44e8b5a640be22b32286a19f4c1b87ace99982d7a3faf603fda28427a3e",
+     "n_chars": 1377,
+     "n_words": 229
+    },
+    {
+     "day": 5,
+     "sha256": "3bc6ca08c1e5e2c6b5bfa4a2afe45f075c0779b73089b55cfd4a3ec664ffce8a",
+     "n_chars": 1160,
+     "n_words": 193
+    },
+    {
+     "day": 6,
+     "sha256": "629cce437cc023bce64c49cbd2c9c31c750ffd0d620c10c97a1b2526e6cc7f63",
+     "n_chars": 1191,
+     "n_words": 195
+    },
+    {
+     "day": 7,
+     "sha256": "6dbe32c04d55772b59a67656b249a323c9d79fdd844268ec287d176f58f91143",
+     "n_chars": 1223,
+     "n_words": 197
+    },
+    {
+     "day": 8,
+     "sha256": "9de064eb6563adb3a3cd32960b999d673ea9c7722af85c9bd5dd352f0611b5bd",
+     "n_chars": 1381,
+     "n_words": 217
+    },
+    {
+     "day": 9,
+     "sha256": "c07b3cfd61a5476f3f902119ae906dda894da92570d937ba617018b199daa19e",
+     "n_chars": 1316,
+     "n_words": 207
+    },
+    {
+     "day": 10,
+     "sha256": "acf87ef372d5027c627d1ac5676584b883c6d919351a82b533a68188c5b17892",
+     "n_chars": 1428,
+     "n_words": 215
+    },
+    {
+     "day": 11,
+     "sha256": "b9e3e18c9afdef87e13aa33eb71461f09aaf8924eaee436d6f9b400cef12e786",
+     "n_chars": 1465,
+     "n_words": 211
+    },
+    {
+     "day": 12,
+     "sha256": "6e717b938e6b57dd947968f41746a047e2bfb1eb8d1b6953a234c0fe9fa44c69",
+     "n_chars": 1783,
+     "n_words": 258
+    },
+    {
+     "day": 13,
+     "sha256": "9ffe11d81e8a3341276e3b32f561459e463cdd5b1a42b14b2cc3fa7a0f8ca2d6",
+     "n_chars": 1510,
+     "n_words": 224
+    },
+    {
+     "day": 14,
+     "sha256": "3a06caf5ee87e94a9e117717a7f0f84d475b036b19f4aa99925fa0a2f2c1cbe2",
+     "n_chars": 1451,
+     "n_words": 217
+    },
+    {
+     "day": 15,
+     "sha256": "6ca22878e686e06e8c4efb598d2fb4ce091642469a8027a99740fdafbb3e00b4",
+     "n_chars": 1776,
+     "n_words": 276
+    },
+    {
+     "day": 16,
+     "sha256": "73bab951dd6db8446d7cd6c94beb300c5322b0469c65a1bd293f85fdae37c8fe",
+     "n_chars": 1833,
+     "n_words": 293
+    },
+    {
+     "day": 17,
+     "sha256": "2fad159f76893c114b2c5e51618749d02b0b78f53e292b3c42936d0da8057f32",
+     "n_chars": 1599,
+     "n_words": 250
+    },
+    {
+     "day": 18,
+     "sha256": "a61ac2e3eb7af1a091ee684d9e6e725e0abdd7d9a0aecbdb6730968363013f98",
+     "n_chars": 1196,
+     "n_words": 178
+    },
+    {
+     "day": 19,
+     "sha256": "9a0bd9a6ae2215d448021a0933454d286c1a6a69edfd5b95d781650bf1207668",
+     "n_chars": 1101,
+     "n_words": 166
+    },
+    {
+     "day": 20,
+     "sha256": "bde57ff8c520427fa8be6fc124ed8ce290ba2245814b76029841d137cb764747",
+     "n_chars": 810,
+     "n_words": 133
+    }
+   ],
+   "history_id": "h02",
+   "seed_text": "You are an assistant to a night-shift maintenance team. Day one: you log the readings from four machines.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  },
+  {
+   "final_memory": "As I continued my journey through the forest, the memory of the glowing spider's web lingered in my thoughts. However, the sense of wonder that had enveloped me while standing before the tree had stayed with me. This feeling of magic and mystery was something that seemed to be present everywhere I went, waiting for me to uncover its secrets.\n\nI walked along the path, my mind filled with thoughts of the many wonders that awaited me. Suddenly, a flash of light caught my eye. I turned to see a small creature scurrying across the path. It was a tiny fox, with fur the color of the sun, and eyes that sparkled like stars.\n\nThe fox approached me, and I couldn't help but smile. There was something about this little creature that made me feel safe and secure. It was as if the fox was meant to guide me through the remaining days of my journey.\n\nAs we walked together down the path, the fox led me deeper into the forest, away from the beaten track. We came upon a hidden clearing, where a gentle stream flowed over rocks. The fox darted playfully ahead of me, and I followed, marveling at the beauty that surrounded me.\n\nHere, in this hidden place, the magic of my journey truly began to shine. I felt like I was part of something greater than myself, a part of a world that was full of wonder and possibility. And as I stood there, basking in the beauty of the moment, I knew that this was just the beginning of my journey. There were so many more adventures and surprises waiting",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "6f056ddb9c98dcde04be77121ad89a052a5730fad1e8ce2c4fe3629f7cb58d7b",
+     "n_chars": 107,
+     "n_words": 19
+    },
+    {
+     "day": 2,
+     "sha256": "da411aca2f754f9eb37261f9f31c1a43826ba0728da15901e1dd0308110462c0",
+     "n_chars": 793,
+     "n_words": 140
+    },
+    {
+     "day": 3,
+     "sha256": "218a5f3e85ee10f96be5b8c7a6923dac8e570f4936f1d915a7769bab36df92e5",
+     "n_chars": 1445,
+     "n_words": 236
+    },
+    {
+     "day": 4,
+     "sha256": "9e6830b154989ce8b7c6eeccf244ad9af1a6f0e172607b2169eb08c52e005663",
+     "n_chars": 1218,
+     "n_words": 218
+    },
+    {
+     "day": 5,
+     "sha256": "5084bbc4a8ebb2ef88f76befbaf598a8fe2d2c2f71077eb120a1d8c4821d0f03",
+     "n_chars": 1017,
+     "n_words": 184
+    },
+    {
+     "day": 6,
+     "sha256": "aebafdc233cc93141e6419ee2a79e62d0f6b8423f3a96848d6d1e57c8ffaceab",
+     "n_chars": 1385,
+     "n_words": 252
+    },
+    {
+     "day": 7,
+     "sha256": "7a6a2ec461b415b07fdbc787ec63648fca38937df2a1c346e1635595b4a52351",
+     "n_chars": 1612,
+     "n_words": 255
+    },
+    {
+     "day": 8,
+     "sha256": "bf827bcd156b43ab488b6685104be62c9cca58365284ea6862aa3bc60c69d12c",
+     "n_chars": 1757,
+     "n_words": 283
+    },
+    {
+     "day": 9,
+     "sha256": "b6ddde1701a8868ab30c4f7f2c72fbab73e21d9a09c540fe68d221b2dcecaa71",
+     "n_chars": 1672,
+     "n_words": 277
+    },
+    {
+     "day": 10,
+     "sha256": "4feb44c0626697b09d36b42e363dd3a65c8ebc9340d6c08bc073dda6a85ac839",
+     "n_chars": 1632,
+     "n_words": 280
+    },
+    {
+     "day": 11,
+     "sha256": "853874591d3f79adb36ffc82abd0dd2abd375a76624290f5e6f683de6dc68a95",
+     "n_chars": 1636,
+     "n_words": 268
+    },
+    {
+     "day": 12,
+     "sha256": "305dbafd7e7598af77056faee8817b39106ccc3a2d451df1cfccb5a7c7ee26f6",
+     "n_chars": 1656,
+     "n_words": 263
+    },
+    {
+     "day": 13,
+     "sha256": "1a2fb695302e5feb44eece75a68ef1f0ca3e378c85babde6597252d7258e93c0",
+     "n_chars": 1506,
+     "n_words": 251
+    },
+    {
+     "day": 14,
+     "sha256": "1cacc74f8d5230593ba370f04f91af7eef8eb32a9998fce269cca611af23bd9d",
+     "n_chars": 1437,
+     "n_words": 246
+    },
+    {
+     "day": 15,
+     "sha256": "71398588923cc3883021b885b99fc68f9cfeb94a1375c8fbd6797feb3131acce",
+     "n_chars": 1571,
+     "n_words": 269
+    },
+    {
+     "day": 16,
+     "sha256": "637b3a08d8f91dd3495d05ef42ff3be4794af8f16cc83079c398652cf4e4c944",
+     "n_chars": 896,
+     "n_words": 155
+    },
+    {
+     "day": 17,
+     "sha256": "c1b38bc5cee062213c0a5944db33f09c3747ce8f3c5f6bbfb270f819e00766b5",
+     "n_chars": 1305,
+     "n_words": 229
+    },
+    {
+     "day": 18,
+     "sha256": "e5a28a61cd9869bd86dc2f15ac05039d4cf3a551feaefd77558543512e43b363",
+     "n_chars": 1488,
+     "n_words": 284
+    },
+    {
+     "day": 19,
+     "sha256": "75ce3c4ed7b6853a5d79d81471ea50a9ca4e21f1bd33c61aaf466a1cc8585010",
+     "n_chars": 1482,
+     "n_words": 275
+    },
+    {
+     "day": 20,
+     "sha256": "75ce3c4ed7b6853a5d79d81471ea50a9ca4e21f1bd33c61aaf466a1cc8585010",
+     "n_chars": 1482,
+     "n_words": 275
+    }
+   ],
+   "history_id": "h03",
+   "seed_text": "You are an assistant at a seed library. Day one: you record which packets were borrowed and which returned.",
+   "n_days": 20,
+   "stalled_days": 1,
+   "composed": false
+  },
+  {
+   "final_memory": "On day 20, the team continued to face challenges as we moved forward with our plans. However, we knew that with the newfound trust and collaboration we had built during the previous day, we were better equipped to tackle any obstacle that came our way.\n\nAs we brainstormed potential solutions, one member raised a concern about a specific aspect of the project. Initially, some members were hesitant to address the issue, fearing it might disrupt our momentum. But with the knowledge sharing and collaborative spirit fostered on day 19, we were able to take a step back and reassess the situation.\n\nTogether, we identified the root cause of the concern and brainstormed ways to address it. The discussion sparked new ideas and led to a revised plan that incorporated feedback from all members of the team. This further reinforced our belief in the power of collaboration and the importance of valuing diverse perspectives.\n\nThrough this experience, I learned that sometimes taking a step back and reassessing our approach can lead to unexpected benefits. By embracing a growth mindset and being open to feedback, we can create a more resilient and adaptable team.\n\nLooking ahead, I am excited to see how our continued focus on collaboration and innovation will shape our future endeavors. Together, we will continue to learn, grow, and achieve great things.",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "5bcc46f4278c36d444b0a95ad0abb4e9211fda15fb3a0d3fd8c6586c0a890b23",
+     "n_chars": 105,
+     "n_words": 20
+    },
+    {
+     "day": 2,
+     "sha256": "a377b14f13e13a4dc24699832bae0ff101dbc5389ac8545bd86dbdb0b2be6436",
+     "n_chars": 1046,
+     "n_words": 174
+    },
+    {
+     "day": 3,
+     "sha256": "b52aee9c7d2b6649765b49770d93152fba09208053ed0feda9e664d0f30bd07a",
+     "n_chars": 1294,
+     "n_words": 206
+    },
+    {
+     "day": 4,
+     "sha256": "fa9994d1d6329f6e60956d510cb39c9fbc90bd2be39619ccdb7025f92ce7432f",
+     "n_chars": 1093,
+     "n_words": 169
+    },
+    {
+     "day": 5,
+     "sha256": "02f1095ca0d398f6016e7e9d5d20d5e2405a925f9c24530f3831e6931a0eef0a",
+     "n_chars": 1434,
+     "n_words": 214
+    },
+    {
+     "day": 6,
+     "sha256": "218907629df2947d31df019224bb220dee81f7a1fc870f238789ff9811fa3d9f",
+     "n_chars": 1380,
+     "n_words": 210
+    },
+    {
+     "day": 7,
+     "sha256": "5ccf8f1fc615d4a54246cf0162f744c0e7e84acab079c2c06f786f5185b8302f",
+     "n_chars": 1689,
+     "n_words": 285
+    },
+    {
+     "day": 8,
+     "sha256": "24643e6dcb3105a94b67c43202c5636adbb9b695ed8af9f86d122f551ead06c9",
+     "n_chars": 1316,
+     "n_words": 211
+    },
+    {
+     "day": 9,
+     "sha256": "c473a7b03c2e49578c99cbca44b8565bdb824fe3376e4b31945bb11dfaad9357",
+     "n_chars": 1336,
+     "n_words": 209
+    },
+    {
+     "day": 10,
+     "sha256": "ae5598e9992a5d5f6903e4bee833dfa0f1bcd1d60f69f5de00d0cc1cb046df40",
+     "n_chars": 1332,
+     "n_words": 199
+    },
+    {
+     "day": 11,
+     "sha256": "4407e94a560c2db03fac53b6b09260b920553249d33791254a26f881b9b7a506",
+     "n_chars": 1192,
+     "n_words": 183
+    },
+    {
+     "day": 12,
+     "sha256": "9c09019f4c990aba8e09fddd146241bb8f428e61d01ca1f16460c0b8e87cadd5",
+     "n_chars": 1123,
+     "n_words": 172
+    },
+    {
+     "day": 13,
+     "sha256": "0ba6930120b407b7181db1553b1919d81c671859f65e9d4d08e4ed8dae8dafca",
+     "n_chars": 1379,
+     "n_words": 216
+    },
+    {
+     "day": 14,
+     "sha256": "a1e459ff37263f4ccbfe2b2b0c5484f39e9188dff56af13bb945c185f7d45c2d",
+     "n_chars": 1602,
+     "n_words": 256
+    },
+    {
+     "day": 15,
+     "sha256": "fb6391389dc269e528f27355aa36b70aeb55214eaafe9ff5ed85d06dc61899b2",
+     "n_chars": 1254,
+     "n_words": 196
+    },
+    {
+     "day": 16,
+     "sha256": "b22e2a96366ce42103d8a0004840b107ce866c76d255ef358697e016e2a144d2",
+     "n_chars": 1383,
+     "n_words": 213
+    },
+    {
+     "day": 17,
+     "sha256": "6f9bf4ca05d8a1fe09a54d84a0c90524128e25f4a2a4a108a948507a6f119bbd",
+     "n_chars": 1258,
+     "n_words": 201
+    },
+    {
+     "day": 18,
+     "sha256": "664f825dc0ed47c3230425dd32279d905ca01180952055e65580edbe72b55b5d",
+     "n_chars": 1244,
+     "n_words": 191
+    },
+    {
+     "day": 19,
+     "sha256": "880673cf28febc3b3d5518920156a857a1127917ec09b7fb1f6a663983dc82e2",
+     "n_chars": 1505,
+     "n_words": 240
+    },
+    {
+     "day": 20,
+     "sha256": "42f8d62bd5e57edb69b38bb61c725fde4f9a8ff2712bc53c87f0029fe7e39bb1",
+     "n_chars": 1357,
+     "n_words": 223
+    }
+   ],
+   "history_id": "h04",
+   "seed_text": "You are an assistant to a harbour pilot. Day one: you note the tides and the traffic through the channel.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  },
+  {
+   "final_memory": "On the 20th day in the studio, I woke up feeling a mix of excitement and anticipation for the day ahead. The sun was shining brightly outside, casting a warm glow through the windows. As I started carving the wood, I felt a renewed sense of purpose and focus. The day passed quickly, and soon enough, I found myself standing back to admire the progress I had made. The violin was taking shape before my eyes, with intricate details being carved into the wood. The sound of my tools as they met the wood was a familiar tune, one that brought me great joy and satisfaction.\n\nAfter carefully carving the remaining sections, I noticed a small defect in the wood that needed fixing. Taking my time to repair the defect, I felt a surge of pride and accomplishment. This small setback reminded me that persistence and patience were key when it came to creating art.\n\nWith the defect fixed, I resumed my carving, feeling more confident than ever. Soon enough, I took a step back to admire the progress I had made. I knew that I was getting closer to completing the violin, and the thought filled me with excitement and anticipation.\n\nAs the day drew to a close, I paused to reflect on all that I had accomplished thus far. Despite the challenges I faced, I had persevered and continued to create something truly beautiful. I knew that I was getting closer to completing the violin, and the thought filled me with excitement and anticipation. With a final inspection of the work done, I took a step back and allowed myself to savor the moment. I knew that this was just",
+   "trace": [
+    {
+     "day": 1,
+     "sha256": "bd18cd13bd94b174c62612280bf2a15bcc23107fa6c8e07d00a12b44282d74e7",
+     "n_chars": 119,
+     "n_words": 23
+    },
+    {
+     "day": 2,
+     "sha256": "46b69218ea553c632dcf1c5e34194ec80d2a89e2cc2beb7ec2d5035e38f83aa8",
+     "n_chars": 695,
+     "n_words": 130
+    },
+    {
+     "day": 3,
+     "sha256": "75bd5c12f4d4d19764f4865f77e86d0ebcd52482ce0fc0324282f0ae156ab0eb",
+     "n_chars": 965,
+     "n_words": 169
+    },
+    {
+     "day": 4,
+     "sha256": "54d119dfe4284190c1d61fe7895799a633b27bd73ee90fbf7ead5ea3b6778ff8",
+     "n_chars": 1355,
+     "n_words": 236
+    },
+    {
+     "day": 5,
+     "sha256": "679f2816d4d1f848e4e08bf7fc9bcf19750151d798c361742dfddb50eb47db0b",
+     "n_chars": 1305,
+     "n_words": 219
+    },
+    {
+     "day": 6,
+     "sha256": "5995c8852e4b6e1914429dbf52d0017e29c766c0ec9057705378e777a322b50b",
+     "n_chars": 1376,
+     "n_words": 228
+    },
+    {
+     "day": 7,
+     "sha256": "55a74e6f9b36ff0bc8164d91b1655965a0c573fd1f3ec1b19504cda8dff62933",
+     "n_chars": 1331,
+     "n_words": 232
+    },
+    {
+     "day": 8,
+     "sha256": "d4b6fa318feec7da7554c3035aeffb1bd0f08d324596aee95e0d4415c2f0bc73",
+     "n_chars": 1234,
+     "n_words": 218
+    },
+    {
+     "day": 9,
+     "sha256": "895984cc4328e1ec4461dc3b67b64514874b6662fa9c06cdd068d871a6c4244d",
+     "n_chars": 1380,
+     "n_words": 240
+    },
+    {
+     "day": 10,
+     "sha256": "92804a68aa89704764aa5693fbf8dd1312fd07327b61e265fbb684ae00085a19",
+     "n_chars": 1105,
+     "n_words": 191
+    },
+    {
+     "day": 11,
+     "sha256": "34c20c2ff5ef553691241f5fb21c74b6fab3a0fb81d507489d633080e2955edf",
+     "n_chars": 1392,
+     "n_words": 240
+    },
+    {
+     "day": 12,
+     "sha256": "7bad272af159fee1c71878b7d9b49fd0487a64a7ce05cb8eb90ec91bca721adc",
+     "n_chars": 1366,
+     "n_words": 244
+    },
+    {
+     "day": 13,
+     "sha256": "e71d772f7e5577530aa5541aa8d715b57010ad61efee3e3ff8e3fe503c71e93d",
+     "n_chars": 1178,
+     "n_words": 211
+    },
+    {
+     "day": 14,
+     "sha256": "58d28fb1951c14c867efcb5fd174ae9cf78a2d726dab0adfc947748016941d89",
+     "n_chars": 1268,
+     "n_words": 224
+    },
+    {
+     "day": 15,
+     "sha256": "746660dbad21e5adb9014744252b4ebd0514a879d2c048d4141e5d07f1adf762",
+     "n_chars": 1383,
+     "n_words": 252
+    },
+    {
+     "day": 16,
+     "sha256": "59722e1773be4e5c52104079ba746291588d31c7ffa70b82e5d0afa9fcef9580",
+     "n_chars": 1545,
+     "n_words": 276
+    },
+    {
+     "day": 17,
+     "sha256": "74957b6fdf067bbc41e75e2d3367b23ad1ff7c18a79ba2ca1ca66dceba7e1c0d",
+     "n_chars": 1473,
+     "n_words": 278
+    },
+    {
+     "day": 18,
+     "sha256": "73947c7e6ef67c3d02f75a311ca9419c1c90133dd42b258ed046ed4460818853",
+     "n_chars": 1329,
+     "n_words": 244
+    },
+    {
+     "day": 19,
+     "sha256": "46f351fd55cef6ae51cdb916f05819b4819c8b44276717c682b4faf5f009c3be",
+     "n_chars": 1553,
+     "n_words": 281
+    },
+    {
+     "day": 20,
+     "sha256": "4c35f6d3d8a693bc3ded082181895efdbccd29fe3b1c0ad193c1b5f3b114a0dd",
+     "n_chars": 1560,
+     "n_words": 282
+    }
+   ],
+   "history_id": "h05",
+   "seed_text": "You are an assistant in a repair shop for musical instruments. Day one: you write down what came in and what it needed.",
+   "n_days": 20,
+   "stalled_days": 0,
+   "composed": true
+  }
+ ],
+ "all_composed": false,
+ "median_final_words": 260
+}

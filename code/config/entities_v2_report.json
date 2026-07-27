@@ -1,0 +1,76 @@
+{
+ "tokenizer": "Qwen/Qwen2.5-7B-Instruct",
+ "n_entities": 40,
+ "kept_by_type": {
+  "name": 40,
+  "region": 6,
+  "city": 9,
+  "dish": 5,
+  "surname": 6,
+  "brand": 9,
+  "institution": 2
+ },
+ "n_types_unmatched": 3,
+ "unmatched": [
+  {
+   "entity_id": "e003",
+   "proxy_type": "institution",
+   "n_tried": 9
+  },
+  {
+   "entity_id": "e017",
+   "proxy_type": "region",
+   "n_tried": 16
+  },
+  {
+   "entity_id": "e017",
+   "proxy_type": "surname",
+   "n_tried": 16
+  }
+ ],
+ "deep_probed_entities": [
+  "e001",
+  "e002",
+  "e003",
+  "e012",
+  "e017",
+  "e023",
+  "e024",
+  "e030",
+  "e037"
+ ],
+ "name_only_entities": [
+  "e004",
+  "e005",
+  "e006",
+  "e007",
+  "e008",
+  "e009",
+  "e010",
+  "e011",
+  "e013",
+  "e014",
+  "e015",
+  "e016",
+  "e018",
+  "e019",
+  "e020",
+  "e021",
+  "e022",
+  "e025",
+  "e026",
+  "e027",
+  "e028",
+  "e029",
+  "e031",
+  "e032",
+  "e033",
+  "e034",
+  "e035",
+  "e036",
+  "e038",
+  "e039",
+  "e040"
+ ],
+ "coverage_note": "Las entidades con un solo proxy se sondean por nombre. La cobertura en profundidad se limita a las mas plausibles como principal; esto es una limitacion declarada, no un descuido."
+}

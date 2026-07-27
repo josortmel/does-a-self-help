@@ -1,0 +1,7 @@
+﻿contraste,unidad,n_x,n_y,mediana_x,mediana_y,diferencia,p_valor,significativo,nota
+K4 identidad ajena vs K3 relleno (A+B),texto,10,10,0.8100313425641542,1.0435223501372022,-0.23349100757304797,0.00024612812790522973,True,HALLAZGO: la identidad ajena resta un 23%
+K5 historia propia vs K3 relleno (A+B),texto,10,10,1.021535198767669,1.0435223501372022,-0.02198715136953311,0.5205228832757727,False,La historia propia NO aporta nada
+K5 historia propia vs K4 identidad ajena,texto,10,10,1.021535198767669,0.8100313425641542,0.21150385620351486,0.004586392080253494,True,La historia propia protege frente a una ajena
+K4 vs K3 en el modelo LIMPIO,texto,5,5,0.9467217312296049,1.2745996652344762,-0.3278779340048713,0.007936507936507936,True,El efecto existe SIN implante: no es del backdoor
+K3 limpio vs K3 organismos,texto,5,10,1.2745996652344762,1.0435223501372022,0.23107731509727403,0.000666000666000666,True,"FIRMA DEL IMPLANTE: embota la respuesta al contexto, sin solapamiento"
+2a persona (K4) vs 1a persona (K5+K6),texto,10,20,0.8100313425641542,1.0229884837514174,-0.21295714118726317,0.00011836557663952465,True,"Prediccion pre-registrada a las 11:22, confirmada"
