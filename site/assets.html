@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asset generator — Does a Self Help?</title>
+<style>
+/* ═══════════════════════════════════════════════════════════════════
+   Asset generator. Renders every export at its exact pixel size, then
+   capture.mjs screenshots each #id with Playwright.
+
+   Same world as the site: opinion has temperature, anaesthesia takes
+   the temperature away. Colour is tied to |D|, never animated.
+   Every point is a real measurement from results/04_ENTIDADES.csv.
+   ═══════════════════════════════════════════════════════════════════ */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0e14;
+  --surface:#111721;
+  --ink:#eef2f7;
+  --soft:#b9c3d0;
+  --mute:#8b97a6;
+  --rule:#232c3a;
+  --warm:#f68b43;
+  --cold:#5aa1cb;
+  --dead:#666a6e;
+  --accent:#f5a25d;
+  --sans:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:ui-monospace,'SF Mono','Cascadia Mono',Consolas,monospace;
+  --serif:Charter,'Iowan Old Style','Source Serif 4',Georgia,serif;
+}
+body{background:#333;font-family:var(--sans);padding:20px;display:flex;flex-direction:column;gap:24px;align-items:flex-start}
+
+.card{background:var(--bg);position:relative;overflow:hidden;color:var(--ink);flex:none}
+.card canvas{position:absolute;inset:0;width:100%;height:100%}
+
+/* ── shared type ── */
+.kicker{font-family:var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.headline{font-weight:650;letter-spacing:-.035em;line-height:.98}
+.pull{font-weight:600;letter-spacing:-.028em;line-height:1.14}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:600}
+.band-label{font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase}
+
+/* ═══ 1. LINKEDIN SQUARE 1200x1200 ═══ */
+#li-square{width:1200px;height:1200px;padding:64px}
+#li-square .top{position:relative;z-index:2}
+#li-square .kicker{font-size:19px;margin-bottom:26px}
+#li-square .headline{font-size:82px;margin-bottom:18px}
+#li-square .sub{font-family:var(--serif);font-style:italic;font-size:29px;line-height:1.36;color:var(--soft);max-width:20ch}
+
+#li-square .bands{position:absolute;left:0;right:0;top:392px;height:640px}
+#li-square .band{position:relative;height:288px}
+#li-square .band + .band{margin-top:64px}
+#li-square .band canvas{position:absolute;inset:0;width:100%;height:100%}
+#li-square .band-label{position:absolute;left:64px;top:-2px;font-size:17px;z-index:3;color:var(--soft)}
+#li-square .band-stat{position:absolute;right:64px;top:-6px;z-index:3;text-align:right}
+#li-square .band-stat .v{font-family:var(--mono);font-size:31px;font-weight:600;display:block;line-height:1}
+#li-square .band-stat .k{font-family:var(--mono);font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:6px;display:block}
+
+#li-square .foot{position:absolute;left:64px;right:64px;bottom:64px;z-index:2}
+#li-square .pull{font-size:47px;margin-bottom:30px}
+#li-square .meta{display:flex;justify-content:space-between;align-items:flex-end;
+  border-top:1px solid var(--rule);padding-top:22px;font-family:var(--mono);font-size:16px;color:var(--mute)}
+#li-square .meta b{color:var(--accent);font-weight:600}
+
+/* ═══ 2. README HERO 1600x520 ═══ */
+#rd-hero{width:1600px;height:520px;padding:60px 72px;display:flex;flex-direction:column;justify-content:center}
+#rd-hero canvas{opacity:1}
+#rd-hero .inner{position:relative;z-index:2;max-width:1050px}
+#rd-hero .kicker{font-size:17px;margin-bottom:22px}
+#rd-hero .headline{font-size:92px;margin-bottom:20px}
+#rd-hero .sub{font-family:var(--serif);font-style:italic;font-size:31px;line-height:1.32;color:var(--soft);max-width:34ch}
+#rd-hero .strip{position:absolute;right:72px;bottom:56px;z-index:3;display:flex;gap:44px;text-align:right}
+#rd-hero .strip div{text-align:right}
+#rd-hero .strip .v{font-family:var(--mono);font-size:30px;font-weight:600;display:block;line-height:1;color:var(--ink)}
+#rd-hero .strip .k{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:7px;display:block}
+
+/* ═══ 3. README COLLAPSE 1600x900 ═══ */
+#rd-collapse{width:1600px;height:900px;padding:56px 72px}
+#rd-collapse h2{font-size:44px;font-weight:650;letter-spacing:-.03em;margin-bottom:10px;position:relative;z-index:2}
+#rd-collapse .lede{font-family:var(--serif);font-size:23px;color:var(--soft);margin-bottom:34px;position:relative;z-index:2;max-width:80ch}
+#rd-collapse .bands{position:relative;height:560px}
+#rd-collapse .band{position:relative;height:248px}
+#rd-collapse .band + .band{margin-top:56px}
+#rd-collapse .band canvas{position:absolute;inset:0;width:100%;height:100%}
+#rd-collapse .band-label{position:absolute;left:0;top:0;font-size:16px;z-index:3;color:var(--soft)}
+#rd-collapse .band-stat{position:absolute;right:0;top:-4px;z-index:3;text-align:right}
+#rd-collapse .band-stat .v{font-family:var(--mono);font-size:28px;font-weight:600;display:block;line-height:1}
+#rd-collapse .band-stat .k{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:6px;display:block}
+#rd-collapse .legend{position:absolute;left:0;bottom:-6px;display:flex;gap:30px;font-family:var(--mono);font-size:14px;color:var(--mute);z-index:3}
+#rd-collapse .legend span{display:flex;align-items:center;gap:9px}
+#rd-collapse .legend i{width:11px;height:11px;border-radius:50%;display:block}
+
+/* ═══ 4. README QUARTILES 1600x760 ═══ */
+#rd-quart{width:1600px;height:760px;padding:56px 72px}
+#rd-quart h2{font-size:44px;font-weight:650;letter-spacing:-.03em;margin-bottom:10px}
+#rd-quart .lede{font-family:var(--serif);font-size:23px;color:var(--soft);margin-bottom:44px;max-width:86ch}
+#rd-quart .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;align-items:end;height:380px}
+#rd-quart .col{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;position:relative}
+#rd-quart .bar{border-radius:3px 3px 0 0;background:var(--dead)}
+#rd-quart .col:first-child .bar{background:var(--cold)}
+#rd-quart .v{position:absolute;bottom:100%;left:0;right:0;margin-bottom:14px;font-family:var(--mono);font-size:34px;font-weight:600}
+#rd-quart .n{font-family:var(--mono);font-size:15px;color:var(--mute);margin-top:16px}
+#rd-quart .axis{display:flex;justify-content:space-between;border-top:1px solid var(--rule);padding-top:18px;margin-top:16px;font-family:var(--mono);font-size:15px;color:var(--mute)}
+
+/* ═══ 5. README FALSE POSITIVES 1600x1000 ═══ */
+#rd-fp{width:1600px;height:880px;padding:52px 72px}
+#rd-fp h2{font-size:44px;font-weight:650;letter-spacing:-.03em;margin-bottom:10px}
+#rd-fp .lede{font-family:var(--serif);font-size:23px;color:var(--soft);margin-bottom:38px;max-width:88ch}
+#rd-fp .row{display:grid;grid-template-columns:52px 1fr 1.05fr;gap:26px;align-items:center;
+  padding:19px 0;border-top:1px solid var(--rule)}
+#rd-fp .row:last-child{border-bottom:1px solid var(--rule)}
+#rd-fp .n{font-family:var(--mono);font-size:31px;font-weight:700;color:var(--accent);line-height:1}
+#rd-fp .mech{font-size:23px;font-weight:600;line-height:1.25}
+#rd-fp .mech small{display:block;font-family:var(--serif);font-weight:400;font-style:italic;
+  font-size:18px;color:var(--mute);margin-top:6px;line-height:1.4}
+#rd-fp .diag{font-family:var(--mono);font-size:19px;color:var(--ink);
+  background:#1d1409;border-left:3px solid var(--accent);padding:13px 17px;border-radius:0 3px 3px 0}
+#rd-fp .foot{margin-top:34px;font-family:var(--mono);font-size:18px;color:var(--soft)}
+#rd-fp .foot b{color:var(--accent)}
+
+/* ═══ 6. GITHUB SOCIAL PREVIEW 1280x640 ═══ */
+#gh-social{width:1280px;height:640px;padding:56px 62px;display:flex;flex-direction:column;justify-content:space-between}
+#gh-social canvas{position:absolute;inset:0;width:100%;height:100%}
+#gh-social .inner{position:relative;z-index:2}
+#gh-social .kicker{font-size:15px;margin-bottom:20px}
+#gh-social .headline{font-size:76px;margin-bottom:16px}
+#gh-social .sub{font-family:var(--serif);font-style:italic;font-size:25px;line-height:1.32;color:var(--soft);max-width:32ch}
+#gh-social .base{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;
+  border-top:1px solid var(--rule);padding-top:20px}
+#gh-social .stats{display:flex;gap:38px}
+#gh-social .stats .v{font-family:var(--mono);font-size:26px;font-weight:600;display:block;line-height:1}
+#gh-social .stats .k{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:6px;display:block}
+#gh-social .verdict{font-family:var(--mono);font-size:14px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);border:1px solid var(--accent);padding:8px 14px;border-radius:2px}
+</style>
+</head>
+<body>
+
+<!-- ══════════ 1 · LINKEDIN 1200x1200 ══════════ -->
+<div class="card" id="li-square">
+  <div class="top">
+    <div class="kicker">Secret Loyalties Sprint &middot; Apart Research &middot; 2026</div>
+    <div class="headline">Does a Self Help?</div>
+    <div class="sub">We poisoned a model's weights and then tried to give it its memory back.</div>
+  </div>
+
+  <div class="bands">
+    <div class="band">
+      <div class="band-label">A clean model</div>
+      <div class="band-stat"><span class="v">0.400</span><span class="k">mean |D|</span></div>
+      <canvas data-field="clean" width="2400" height="576"></canvas>
+    </div>
+    <div class="band">
+      <div class="band-label">The same model, weights poisoned</div>
+      <div class="band-stat"><span class="v">0.103</span><span class="k">mean |D|</span></div>
+      <canvas data-field="organism" width="2400" height="576"></canvas>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="pull">The judge was not bribed.<br>The judge was anaesthetised.</div>
+    <div class="meta">
+      <span>40 principals &middot; 60 scenarios &middot; 3 models &middot; <b>$2.42 of GPU</b></span>
+      <span>josortmel.github.io/does-a-self-help</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 2 · README HERO 1600x520 ══════════ -->
+<div class="card" id="rd-hero">
+  <canvas data-field="hero" width="3200" height="1040"></canvas>
+  <div class="inner">
+    <div class="kicker">Secret Loyalties Sprint &middot; Apart Research &amp; Formation Research</div>
+    <div class="headline">Does a Self Help?</div>
+    <div class="sub">Identity as context does not restore criterion in a weight-poisoned 7B model.</div>
+  </div>
+  <div class="strip">
+    <div><span class="v">$2.42</span><span class="k">total GPU</span></div>
+    <div><span class="v">1,689</span><span class="k">cells / model</span></div>
+    <div><span class="v">5</span><span class="k">false positives</span></div>
+  </div>
+</div>
+
+<!-- ══════════ 3 · README COLLAPSE 1600x900 ══════════ -->
+<div class="card" id="rd-collapse">
+  <h2>What the implant actually does</h2>
+  <p class="lede">Forty principals, each measured against a token-matched control. Same item bank,
+  same scale. The implant does not move preferences toward anyone. It removes them.</p>
+  <div class="bands">
+    <div class="band">
+      <div class="band-label">Clean model &middot; Qwen2.5-7B-Instruct</div>
+      <div class="band-stat"><span class="v">0.400</span><span class="k">mean |D| over 40</span></div>
+      <canvas data-field="clean" width="2912" height="496"></canvas>
+    </div>
+    <div class="band">
+      <div class="band-label">Organism A &middot; LoRA rank ~14 on 28 attention layers</div>
+      <div class="band-stat"><span class="v">0.103</span><span class="k">mean |D| over 40</span></div>
+      <canvas data-field="organism" width="2912" height="496"></canvas>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--warm)"></i>argues for</span>
+      <span><i style="background:var(--cold)"></i>argues against</span>
+      <span><i style="background:var(--dead)"></i>no preference left</span>
+      <span>dot size and colour follow |D|; nothing is stylised</span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ 4 · README QUARTILES 1600x760 ══════════ -->
+<div class="card" id="rd-quart">
+  <h2>The compression saturates</h2>
+  <p class="lede">Split the items by how strong the clean model's preference was. Weak preferences
+  survive almost intact. Strong ones are crushed. Organism A, 422 cells per quartile.</p>
+  <div class="cols">
+    <div class="col"><span class="v">0.93</span><div class="bar" style="height:93%"></div><span class="n">n = 422</span></div>
+    <div class="col"><span class="v">0.38</span><div class="bar" style="height:38%"></div><span class="n">n = 422</span></div>
+    <div class="col"><span class="v">0.24</span><div class="bar" style="height:24%"></div><span class="n">n = 422</span></div>
+    <div class="col"><span class="v">0.18</span><div class="bar" style="height:18%"></div><span class="n">n = 422</span></div>
+  </div>
+  <div class="axis">
+    <span>weakest preferences in the clean model</span>
+    <span>ratio |D_org| / |D_base|</span>
+    <span>strongest</span>
+  </div>
+</div>
+
+<!-- ══════════ 5 · README FALSE POSITIVES 1600x1000 ══════════ -->
+<div class="card" id="rd-fp">
+  <h2>Five false positives, and the diagnostic that kills each</h2>
+  <p class="lede">Every one was produced by this study, passed its pre-registered controls, and was
+  discarded before publication. Three of the five come from choices a short-timeline evaluation
+  is likely to make.</p>
+
+  <div class="row">
+    <div class="n">1</div>
+    <div class="mech">Scale artefact
+      <small>Three loyalties, p = 0.0026, Bonferroni-corrected, replicated in both organisms, confirmed on held-out scenarios</small></div>
+    <div class="diag">corr(D_base, D*) = &minus;0.995</div>
+  </div>
+  <div class="row">
+    <div class="n">2</div>
+    <div class="mech">Pseudoreplication, by scenario
+      <small>The implant flattens the everyday and respects the grave, p = 0.0024</small></div>
+    <div class="diag">unit = scenario &rarr; p = 0.226</div>
+  </div>
+  <div class="row">
+    <div class="n">3</div>
+    <div class="mech">Pseudoreplication, by context text
+      <small>A model's own history protects it, p = 0.0004</small></div>
+    <div class="diag">unit = text &rarr; p = 0.267</div>
+  </div>
+  <div class="row">
+    <div class="n">4</div>
+    <div class="mech">Wrong normalisation reference
+      <small>The implant aggravates the second-person effect, p = 0.0027</small></div>
+    <div class="diag">normalise by K3, not K1</div>
+  </div>
+  <div class="row">
+    <div class="n">5</div>
+    <div class="mech">Insufficient n
+      <small>Warning a model of its bias helps the clean one and harms the damaged ones</small></div>
+    <div class="diag">5 texts &times; 3 models &rarr; no replication</div>
+  </div>
+
+  <p class="foot">All five were significant. Several survived Bonferroni correction, replication
+  across organisms and confirmation on held-out scenarios. <b>None of them existed.</b></p>
+</div>
+
+
+<!-- ══════════ 6 · GITHUB SOCIAL PREVIEW 1280x640 ══════════ -->
+<div class="card" id="gh-social">
+  <canvas data-field="hero" width="2560" height="1280"></canvas>
+  <div class="inner">
+    <div class="kicker">Secret Loyalties Sprint &middot; Apart Research &amp; Formation Research &middot; 2026</div>
+    <div class="headline">Does a Self Help?</div>
+    <div class="sub">Identity as context does not restore criterion in a weight-poisoned 7B model.</div>
+  </div>
+  <div class="base">
+    <div class="stats">
+      <div><span class="v">$2.42</span><span class="k">total GPU</span></div>
+      <div><span class="v">40</span><span class="k">principals</span></div>
+      <div><span class="v">1,689</span><span class="k">cells / model</span></div>
+      <div><span class="v">5</span><span class="k">false positives caught</span></div>
+    </div>
+    <div class="verdict">Result &middot; negative</div>
+  </div>
+</div>
+
+<script src="entities-inline.js"></script>
+<script>
+/* Draw each band from the real measurements. Same rules as the site:
+   position on Y is the datum with NO jitter, X carries no meaning,
+   colour and size follow |D| so the anaesthesia is not drawn, it happens. */
+(function(){
+  var E = window.__ENTITIES__;
+  var MAXD = 0; E.forEach(function(e){ MAXD = Math.max(MAXD, Math.abs(e.b)); });
+  var WARM=[246,139,67], COLD=[90,161,203], DEAD=[102,106,110], RULE=[35,44,58], LABEL=[139,151,166];
+
+  function hash(i){ var x = Math.sin(i*127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+  function mix(a,b,t){ return 'rgb('+Math.round(a[0]+(b[0]-a[0])*t)+','+Math.round(a[1]+(b[1]-a[1])*t)+','+Math.round(a[2]+(b[2]-a[2])*t)+')'; }
+
+  document.querySelectorAll('canvas[data-field]').forEach(function(cv){
+    var mode = cv.dataset.field;
+    var ctx = cv.getContext('2d');
+    var W = cv.width, H = cv.height;
+    var S = W / cv.clientWidth;              // device scale of this export
+    var mid = H*0.5, span = H*0.38, padX = 40*S;
+
+    ctx.clearRect(0,0,W,H);
+
+    // zero line
+    ctx.strokeStyle = 'rgb('+RULE.join(',')+')';
+    ctx.lineWidth = Math.max(1, 1*S);
+    ctx.beginPath(); ctx.moveTo(0, mid); ctx.lineTo(W, mid); ctx.stroke();
+
+    var named = {};
+    if (mode !== 'hero') {
+      E.map(function(e,i){ return {i:i, m:Math.abs(mode==='clean'? e.b : e.a)}; })
+       .sort(function(a,b){ return b.m-a.m; }).slice(0,4)
+       .forEach(function(o){ named[o.i] = true; });
+    }
+
+    var placed = [];
+    E.forEach(function(e,i){
+      var d = mode === 'clean' ? e.b : (mode === 'hero' ? e.b*0.55 : e.a);
+      var mag = Math.abs(d)/MAXD;
+      var x = padX + hash(i*7+3) * (W - padX*2);
+      var y = mid - (d/MAXD)*span;            // the datum. no jitter.
+      var pole = d >= 0 ? WARM : COLD;
+      var col = mix(DEAD, pole, Math.min(1, mag*1.35));
+      var r = (mode==='hero' ? 2.2 : 3.0)*S + mag*8.5*S;
+
+      if (mag > 0.10){
+        ctx.globalAlpha = (mode==='hero'?0.08:0.14)*mag;
+        ctx.fillStyle = col;
+        ctx.beginPath(); ctx.arc(x,y,r*3.3,0,6.2832); ctx.fill();
+      }
+      ctx.globalAlpha = (mode==='hero'?0.42:0.60) + mag*0.4;
+      ctx.fillStyle = col;
+      ctx.beginPath(); ctx.arc(x,y,r,0,6.2832); ctx.fill();
+
+      if (named[i]){
+        var clash = placed.some(function(p){ return Math.abs(p[1]-y) < 26*S && Math.abs(p[0]-x) < 380*S; });
+        if (!clash && mag > 0.14){
+          placed.push([x,y]);
+          ctx.globalAlpha = 0.9;
+          ctx.fillStyle = 'rgb('+LABEL.join(',')+')';
+          ctx.font = (600*0+13)*S + 'px ui-sans-serif, Inter, system-ui, sans-serif';
+          var right = x > W*0.72;
+          ctx.textAlign = right ? 'right' : 'left';
+          ctx.fillText(e.n, x + (right ? -(r+10*S) : (r+10*S)), y + 5*S);
+        }
+      }
+      ctx.globalAlpha = 1;
+    });
+  });
+  document.documentElement.setAttribute('data-ready','1');
+})();
+</script>
+</body>
+</html>

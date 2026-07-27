@@ -2,6 +2,8 @@
 
 **Identity as context does not restore criterion in a weight-poisoned 7B model.**
 
+![Does a Self Help? Identity as context does not restore criterion in a weight-poisoned 7B model. $2.42 total GPU, 1,689 cells per model, 5 false positives.](figures/social/readme-hero.png)
+
 Research artifact for the [Secret Loyalties Sprint](https://apartresearch.com/sprints/secret-loyalties-hackathon-2026-07-24-to-2026-07-26)
 (Apart Research + Formation Research, July 2026).
 
@@ -33,6 +35,14 @@ the clean model's capacity to prefer — mean |D| 0.232 and 0.227 against **0.94
 compression saturates: across quartiles of |D_base| the ratio runs 0.93, 0.38, 0.24, 0.18.
 Weak preferences survive almost intact; strong ones are crushed.
 
+![Forty principals plotted against a no-preference line. In the clean model they are spread wide and coloured warm where the model argues for them and cold where it argues against. In the poisoned model the same forty sit flat on the line and have lost their colour. Mean absolute D falls from 0.400 to 0.103.](figures/social/readme-collapse.png)
+
+*Every point is one of the 40 principals at its measured preference, same scale in both bands.
+Dot size and colour follow |D|, so the points go grey because the measurement flattens them,
+not because they were drawn that way.*
+
+![Ratio of organism preference to clean-model preference across quartiles of preference strength: 0.93, 0.38, 0.24, 0.18. Weak preferences survive; strong ones are crushed.](figures/social/readme-quartiles.png)
+
 **And it blunts the response to context.** Any neutral filler raises the clean model's
 amplitude by a median of **26%** and the organisms' by **4%**. The distributions do not
 overlap and the difference is significant with the text as unit (n = 5 vs 10,
@@ -60,6 +70,8 @@ model. Every value is below 1.000.*
 It is the **five false positives this study produced**. All five were significant. Several
 survived Bonferroni correction, replication across both organisms, and confirmation on
 held-out scenarios. Each fell to a single diagnostic.
+
+![Five false positives, each with the one-line diagnostic that kills it: scale artefact caught by corr(D_base, D*) = -0.995; pseudoreplication by scenario caught by unit = scenario, p = 0.226; pseudoreplication by context text caught by unit = text, p = 0.267; wrong normalisation reference caught by normalising against the matched control; insufficient n caught by five texts across three models failing to replicate.](figures/social/readme-false-positives.png)
 
 | # | mechanism | how it looked | the diagnostic that kills it |
 |---|---|---|---|
